@@ -1159,15 +1159,312 @@
 ]
 },
 {
+"ep": 55,
+"ko": {
+"id": "tO6NK-XUBTk",
+"title": "여호와는 나의 목자시니"
+},
+"en": {
+"id": "FAPeuodYHm8",
+"title": "The Lord Is My Shepherd"
+},
+"refs": [
+[
+"psalms",
+23
+]
+],
+"verses": [
+"시편 23:1"
+]
+},
+{
+"ep": 56,
+"ko": {
+"id": "pMK62OLEApM",
+"title": "왜 나를 잊으셨나이까"
+},
+"en": {
+"id": "CH7BsVpG-xA",
+"title": "Why Have You Forgotten Me?"
+},
+"refs": [
+[
+"psalms",
+13
+]
+],
+"verses": [
+"시편 13:1"
+]
+},
+{
+"ep": 57,
+"ko": {
+"id": "xfgYKhGxYEc",
+"title": "정직한 영을 새롭게 하소서"
+},
+"en": {
+"id": "QwyErttOvXg",
+"title": "Renew a Right Spirit Within Me"
+},
+"refs": [
+[
+"psalms",
+51
+]
+],
+"verses": [
+"시편 51:10"
+]
+},
+{
+"ep": 58,
+"ko": {
+"id": "JB11jkYDNaE",
+"title": "내 영혼아 여호와를 송축하라"
+},
+"en": {
+"id": "an1EqLNShvE",
+"title": "Praise Yahweh, My Soul"
+},
+"refs": [
+[
+"psalms",
+103
+]
+],
+"verses": [
+"시편 103:2"
+]
+},
+{
+"ep": 59,
+"ko": {
+"id": "pS7V9Xn28xw",
+"title": "잠잠히 하나님만 바라라"
+},
+"en": {
+"id": "cL6noUf22do",
+"title": "Wait in Silence for God Alone"
+},
+"refs": [
+[
+"psalms",
+62
+]
+],
+"verses": [
+"시편 62:1"
+]
+},
+{
+"ep": 60,
+"ko": {
+"id": "JoRzEVkB2vA",
+"title": "주의 말씀은 내 발에 등이요"
+},
+"en": {
+"id": "29blLgaRBsg",
+"title": "Your Word Is a Lamp to My Feet"
+},
+"refs": [
+[
+"psalms",
+119
+]
+],
+"verses": [
+"시편 119:105"
+]
+},
+{
+"ep": 61,
+"ko": {
+"id": "wamesfGxGhA",
+"title": "내가 산을 향하여 눈을 들리라"
+},
+"en": {
+"id": "5r3M5LheOkY",
+"title": "I Will Lift Up My Eyes to the Hills"
+},
+"refs": [
+[
+"psalms",
+121
+]
+],
+"verses": [
+"시편 121:1"
+]
+},
+{
+"ep": 62,
+"ko": {
+"id": "Wh0Tdt6YyKI",
+"title": "너희는 가만히 있어 내가 하나님 됨을 알지어다"
+},
+"en": {
+"id": "Gir9P-PzjqI",
+"title": "Be Still, and Know That I Am God"
+},
+"refs": [
+[
+"psalms",
+46
+]
+],
+"verses": [
+"시편 46:10"
+]
+},
+{
+"ep": 63,
+"ko": {
+"id": "xJ3wDZMXfRI",
+"title": "주께서 나를 살펴보셨으므로 나를 아시나이다"
+},
+"en": {
+"id": "q6F1adZFQ2g",
+"title": "You Have Searched Me and Known Me"
+},
+"refs": [
+[
+"psalms",
+139
+]
+],
+"verses": [
+"시편 139:1"
+]
+},
+{
+"ep": 64,
+"ko": {
+"id": "8hDnrNWwxTU",
+"title": "눈물을 흘리며 씨를 뿌리는 자는 기쁨으로 거두리로다"
+},
+"en": {
+"id": "R3lMwFdqH2U",
+"title": "Those Who Sow in Tears Will Reap in Joy"
+},
+"refs": [
+[
+"psalms",
+126
+]
+],
+"verses": [
+"시편 126:5"
+]
+},
+{
+"ep": 65,
+"ko": {
+"id": "1SsCinloJLE",
+"title": "복 있는 사람은"
+},
+"en": {
+"id": "eSTTzQYqncs",
+"title": "Blessed Is the One"
+},
+"refs": [
+[
+"psalms",
+1
+]
+],
+"verses": [
+"시편 1:3"
+]
+},
+{
+"ep": 66,
+"ko": {
+"id": "CXfCqrNZt3g",
+"title": "주의 인자하심이 생명보다 나으므로"
+},
+"en": {
+"id": "kZyhhkmW_sc",
+"title": "Your Love Is Better Than Life"
+},
+"refs": [
+[
+"psalms",
+63
+]
+],
+"verses": [
+"시편 63:3"
+]
+},
+{
+"ep": 67,
+"ko": {
+"id": "rLePdchKVxI",
+"title": "내 잔이 넘치나이다"
+},
+"en": {
+"id": "jGehxmBj3_0",
+"title": "My Cup Overflows"
+},
+"refs": [
+[
+"psalms",
+23
+]
+],
+"verses": [
+"시편 23:5"
+]
+},
+{
+"ep": 68,
+"ko": {
+"id": "FjHOVEaPtyY",
+"title": "네 길을 여호와께 맡기라"
+},
+"en": {
+"id": "mhVdXFZAhoc",
+"title": "Commit Your Way to the Lord"
+},
+"refs": [
+[
+"psalms",
+37
+]
+],
+"verses": [
+"시편 37:5"
+]
+},
+{
+"ep": 69,
+"ko": {
+"id": "-fnKmhbCxKc",
+"title": "주는 나의 피난처요 나의 요새라"
+},
+"en": {
+"id": "Fbio_rE5BrQ",
+"title": "My Refuge and My Fortress"
+},
+"refs": [
+[
+"psalms",
+91
+]
+],
+"verses": [
+"시편 91:2"
+]
+},
+{
 "ep": 70,
 "ko": {
 "id": "cuYzYhMYWuM",
 "title": "말의 무게와 온도"
 },
-"en": {
-"id": "wBLxrGF0a84",
-"title": "The Weight and Warmth of Our Words"
-},
+"en": null,
 "refs": [
 [
 "proverbs",
@@ -1184,10 +1481,7 @@
 "id": "aK4b1_0npFo",
 "title": "마음의 중심을 지키는 일"
 },
-"en": {
-"id": "Ahl1rC2l6hI",
-"title": "Guarding What’s at the Center of Your Heart"
-},
+"en": null,
 "refs": [
 [
 "proverbs",
