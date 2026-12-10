@@ -1,5 +1,5 @@
 {
-"version": 1796874972,
+"version": 1796897261,
 "files": {
 "bible/1chronicles.json": "41a83462c28f9e1f",
 "bible/1corinthians.json": "a525fdd9434e5f32",
@@ -136,6 +136,6 @@
 "en/zechariah.json": "7badc70547d2ef1b",
 "en/zephaniah.json": "5b5de5481c4226fb",
 "en_blocked.json": "bf21a9e8fbc5a384",
-"meditations.json": "dd082029b388079e"
+"meditations.json": "2eb8a8b766849433"
 }
 }
