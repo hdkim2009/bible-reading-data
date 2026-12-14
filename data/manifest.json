@@ -1,5 +1,5 @@
 {
-"version": 1797256097,
+"version": 1797259779,
 "files": {
 "bible/1chronicles.json": "7a13dd808e625f01",
 "bible/1corinthians.json": "a525fdd9434e5f32",
@@ -46,7 +46,7 @@
 "bible/jude.json": "0911e0cafe0cd256",
 "bible/judges.json": "ca6cfdee3a728a63",
 "bible/lamentations.json": "3f25c7c50b272cfb",
-"bible/leviticus.json": "f624fb9456d2c955",
+"bible/leviticus.json": "643ba8af14950123",
 "bible/luke.json": "9fa599b00bfad23c",
 "bible/malachi.json": "0a4a5e1a1c41f610",
 "bible/mark.json": "8b4ba998555d48c5",
@@ -67,7 +67,7 @@
 "bible/titus.json": "f9234decd225feba",
 "bible/zechariah.json": "e85f5f5e100cfe09",
 "bible/zephaniah.json": "b30a7c174b282a31",
-"books.json": "db32f58f944f8bf3",
+"books.json": "1bab82170ef9fed0",
 "chrono.json": "ec4ecc02fbd8606d",
 "en/1chronicles.json": "4b1a8de230b9b02a",
 "en/1corinthians.json": "7cc2f3ca7626f991",
@@ -76,7 +76,7 @@
 "en/1peter.json": "78ec768adcb6f4fa",
 "en/1samuel.json": "9f1830f3909be84e",
 "en/1thessalonians.json": "909c395e179a3cc0",
-"en/1timothy.json": "31b644e92bb50c09",
+"en/1timothy.json": "54acc59092f4a5ad",
 "en/2chronicles.json": "0b3da905f4f01522",
 "en/2corinthians.json": "be5186e4c788f2ee",
 "en/2john.json": "eda7dfbbba2e1cf0",
@@ -106,7 +106,7 @@
 "en/isaiah.json": "4de8f52266c426a1",
 "en/james.json": "260a6cb9474e18a6",
 "en/jeremiah.json": "29013fad83335c4c",
-"en/job.json": "9a6d7e4446e11926",
+"en/job.json": "7975c42c16c64004",
 "en/joel.json": "1262b792ecfda702",
 "en/john.json": "9470af18bc2b83a1",
 "en/jonah.json": "b04ea70548f7b887",
@@ -114,7 +114,7 @@
 "en/jude.json": "b7f693e789cc3114",
 "en/judges.json": "67551ceb9429512f",
 "en/lamentations.json": "529680c9e872cbb1",
-"en/leviticus.json": "2c47fc6783942566",
+"en/leviticus.json": "54630fcebd7d16d5",
 "en/luke.json": "7826c2e3ae9e2f01",
 "en/malachi.json": "05074cc01f689d54",
 "en/mark.json": "fde81ecf02368a6d",
@@ -128,7 +128,7 @@
 "en/philippians.json": "b398b82f7009a761",
 "en/proverbs.json": "b0d106411f225b85",
 "en/psalms.json": "b57296bbc1b65243",
-"en/revelation.json": "ccda4d9a7822bd5c",
+"en/revelation.json": "5d166e1b7999aeda",
 "en/romans.json": "5faea0cd50fbb4c6",
 "en/ruth.json": "7cc8c94d1d5ad367",
 "en/songofsolomon.json": "3b53eaab747ecb1b",
@@ -136,6 +136,6 @@
 "en/zechariah.json": "7badc70547d2ef1b",
 "en/zephaniah.json": "5b5de5481c4226fb",
 "en_blocked.json": "bf21a9e8fbc5a384",
-"meditations.json": "d07dca6d5d1d9a5e"
+"meditations.json": "fc93cbf949c75cc1"
 }
 }
