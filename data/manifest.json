@@ -1,5 +1,5 @@
 {
-"version": 1797430497,
+"version": 1797432399,
 "files": {
 "bible/1chronicles.json": "7a13dd808e625f01",
 "bible/1corinthians.json": "2102ac3cc02f7986",
@@ -47,7 +47,7 @@
 "bible/judges.json": "ca6cfdee3a728a63",
 "bible/lamentations.json": "239a986a001a9cfe",
 "bible/leviticus.json": "736a114e13e60736",
-"bible/luke.json": "9f10df131b4bb4d6",
+"bible/luke.json": "09a995e87bd1de61",
 "bible/malachi.json": "0a4a5e1a1c41f610",
 "bible/mark.json": "4f5161bda5e6d74e",
 "bible/matthew.json": "81f5f3da3f9a0af9",
@@ -67,12 +67,12 @@
 "bible/titus.json": "431be1ebd9d1b7be",
 "bible/zechariah.json": "4c5f2a149eaa090d",
 "bible/zephaniah.json": "b30a7c174b282a31",
-"books.json": "5f2301051a214ff3",
+"books.json": "f85a7408e00b2cb3",
 "chrono.json": "cec963a5bf05bc8c",
 "en/1chronicles.json": "4b1a8de230b9b02a",
 "en/1corinthians.json": "7cc2f3ca7626f991",
 "en/1john.json": "c518630790bc87fa",
-"en/1kings.json": "917c93a7ce57a278",
+"en/1kings.json": "98ce11624c2fb387",
 "en/1peter.json": "78ec768adcb6f4fa",
 "en/1samuel.json": "9f1830f3909be84e",
 "en/1thessalonians.json": "909c395e179a3cc0",
@@ -92,7 +92,7 @@
 "en/daniel.json": "e8829b8e3019f70e",
 "en/deuteronomy.json": "3f89e47dbaea09e5",
 "en/ecclesiastes.json": "4d02858aacc93f68",
-"en/ephesians.json": "bae7c1d01ebb653c",
+"en/ephesians.json": "17d05c73aa73c186",
 "en/esther.json": "16c2d44f826d7439",
 "en/exodus.json": "274023d4996ad4ea",
 "en/ezekiel.json": "5fbfc0f113338b8d",
@@ -102,7 +102,7 @@
 "en/habakkuk.json": "3115614a46549629",
 "en/haggai.json": "aa92a8fa118c72ad",
 "en/hebrews.json": "19b66cc70b54c8da",
-"en/hosea.json": "77ac0e79d46b61e2",
+"en/hosea.json": "e8e3bc913338223c",
 "en/isaiah.json": "4de8f52266c426a1",
 "en/james.json": "260a6cb9474e18a6",
 "en/jeremiah.json": "29013fad83335c4c",
@@ -136,7 +136,7 @@
 "en/zechariah.json": "7badc70547d2ef1b",
 "en/zephaniah.json": "5b5de5481c4226fb",
 "en_blocked.json": "bf21a9e8fbc5a384",
-"meditations.json": "c3e5b0a84246de5a",
+"meditations.json": "c45c608bcad939b8",
 "speech.json": "10eeaf38f6c7f40c"
 }
 }

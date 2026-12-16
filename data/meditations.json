@@ -1719,6 +1719,46 @@
 ]
 },
 {
+"ep": 83,
+"ko": {
+"id": "Q_vZBASGfWU",
+"title": "두려워 말라 내가 너와 함께 함이니라"
+},
+"en": {
+"id": "tw9homxClA4",
+"title": "Do Not Fear, for I Am with You"
+},
+"refs": [
+[
+"isaiah",
+41
+]
+],
+"verses": [
+"이사야 41:10"
+]
+},
+{
+"ep": 84,
+"ko": {
+"id": "ge3TGp-46H8",
+"title": "광야에 길과 사막에 강을"
+},
+"en": {
+"id": "L9Par7PxCJg",
+"title": "A Way in the Wilderness"
+},
+"refs": [
+[
+"isaiah",
+43
+]
+],
+"verses": [
+"이사야 43:19"
+]
+},
+{
 "ep": 1012,
 "series": "debate",
 "ko": {

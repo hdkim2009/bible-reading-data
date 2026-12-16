@@ -539,11 +539,11 @@
   "group": "복음서",
   "testament": "NT",
   "chapters": 24,
-  "video": null,
-  "privacy": null,
-  "embeddable": false,
-  "chapterTimes": 0,
-  "verseTimes": 0
+  "video": "6f9SChy-r1M",
+  "privacy": "public",
+  "embeddable": true,
+  "chapterTimes": 24,
+  "verseTimes": 24
  },
  {
   "order": 43,
