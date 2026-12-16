@@ -1679,6 +1679,46 @@
 ]
 },
 {
+"ep": 81,
+"ko": {
+"id": "5IaOvbVYst4",
+"title": "일어나서 함께 가자"
+},
+"en": {
+"id": "Kl5gXzsXLoc",
+"title": "Rise Up and Come Away"
+},
+"refs": [
+[
+"songofsolomon",
+2
+]
+],
+"verses": [
+"아가 2:10"
+]
+},
+{
+"ep": 82,
+"ko": {
+"id": "jqZpUdZHpss",
+"title": "작은 여우를 잡으라"
+},
+"en": {
+"id": "nOdpsEQXqc8",
+"title": "Catch the Little Foxes"
+},
+"refs": [
+[
+"songofsolomon",
+2
+]
+],
+"verses": [
+"아가 2:15"
+]
+},
+{
 "ep": 1012,
 "series": "debate",
 "ko": {
