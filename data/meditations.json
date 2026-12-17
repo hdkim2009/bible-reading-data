@@ -1759,6 +1759,66 @@
 ]
 },
 {
+"ep": 85,
+"ko": {
+"id": "8P7XBHCpLUA",
+"title": "새 힘을 얻으리니"
+},
+"en": {
+"id": "fC3orw5XUWg",
+"title": "They Will Renew Their Strength"
+},
+"refs": [
+[
+"isaiah",
+40
+]
+],
+"verses": [
+"이사야 40:31"
+]
+},
+{
+"ep": 86,
+"ko": {
+"id": "eFWTJdGbGXE",
+"title": "일어나라 빛을 발하라"
+},
+"en": {
+"id": "nrio6lyK4iU",
+"title": "Arise, Shine"
+},
+"refs": [
+[
+"isaiah",
+60
+]
+],
+"verses": [
+"이사야 60:1"
+]
+},
+{
+"ep": 87,
+"ko": {
+"id": "wtbPMK2xt04",
+"title": "그가 찔림은 우리의 허물을 인함이요"
+},
+"en": {
+"id": "oIolphSfUfc",
+"title": "Pierced for Our Transgressions"
+},
+"refs": [
+[
+"isaiah",
+53
+]
+],
+"verses": [
+"이사야 53:5"
+]
+},
+{
 "ep": 1012,
 "series": "debate",
 "ko": {
