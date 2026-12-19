@@ -1820,7 +1820,10 @@
 },
 {
 "ep": 88,
-"ko": null,
+"ko": {
+"id": "_YhwhwrgzyE",
+"title": "부족해도 함께하시는 하나님"
+},
 "en": {
 "id": "BHxXyaUdN4I",
 "title": "I Am With You"
@@ -1837,7 +1840,10 @@
 },
 {
 "ep": 89,
-"ko": null,
+"ko": {
+"id": "okjmNpdc4sY",
+"title": "가뭄에도 마르지 않는 나무처럼"
+},
 "en": {
 "id": "Zw7xaQD5OJ8",
 "title": "Rooted Through the Drought"
@@ -1854,7 +1860,10 @@
 },
 {
 "ep": 90,
-"ko": null,
+"ko": {
+"id": "pCU4IUNZJ-Q",
+"title": "기다림 속에서 붙드는 소망"
+},
 "en": {
 "id": "bs9jHSatvCM",
 "title": "Hope in the Waiting"
@@ -1871,7 +1880,10 @@
 },
 {
 "ep": 91,
-"ko": null,
+"ko": {
+"id": "igPZ1dR72pE",
+"title": "영원한 사랑으로 새롭게 하시는 하나님"
+},
 "en": {
 "id": "TSIV_lyxlXk",
 "title": "Renewed by Everlasting Love"
@@ -1888,7 +1900,10 @@
 },
 {
 "ep": 92,
-"ko": null,
+"ko": {
+"id": "xLZYh1UIx8g",
+"title": "막힌 순간에도 부를 수 있는 하나님"
+},
 "en": {
 "id": "Kyff-YqoVTc",
 "title": "Call to God When the Way Is Closed"
@@ -1905,7 +1920,10 @@
 },
 {
 "ep": 93,
-"ko": null,
+"ko": {
+"id": "It_t9_zZUxo",
+"title": "아침마다 새로운 긍휼"
+},
 "en": {
 "id": "gksh2E8XPv4",
 "title": "New Every Morning"
@@ -1918,6 +1936,146 @@
 ],
 "verses": [
 "예레미야애가 3:21-23"
+]
+},
+{
+"ep": 94,
+"ko": {
+"id": "13ELPekjIGI",
+"title": "우리를 돌이키사 새롭게 하소서"
+},
+"en": {
+"id": "xlEkpw19MpM",
+"title": "Turn Us Back and Renew Us"
+},
+"refs": [
+[
+"lamentations",
+5
+]
+],
+"verses": [
+"예레미야애가 5:19-21"
+]
+},
+{
+"ep": 95,
+"ko": {
+"id": "kMcmYcy_Nbk",
+"title": "파수꾼의 사명"
+},
+"en": {
+"id": "DCnMwwRF7bE",
+"title": "The Watchman's Calling"
+},
+"refs": [
+[
+"ezekiel",
+3
+]
+],
+"verses": [
+"에스겔 3:16-21"
+]
+},
+{
+"ep": 96,
+"ko": {
+"id": "v6LJ8llEizk",
+"title": "돌이켜 살라"
+},
+"en": {
+"id": "gOVPeN0JmAk",
+"title": "Turn and Live"
+},
+"refs": [
+[
+"ezekiel",
+18
+]
+],
+"verses": [
+"에스겔 18:30-32"
+]
+},
+{
+"ep": 97,
+"ko": {
+"id": "2Wgc5tA_hTY",
+"title": "잃은 양을 찾으시는 목자"
+},
+"en": {
+"id": "NOzIuoHzRvg",
+"title": "The Shepherd Who Seeks the Lost"
+},
+"refs": [
+[
+"ezekiel",
+34
+]
+],
+"verses": [
+"에스겔 34:11-16"
+]
+},
+{
+"ep": 98,
+"ko": {
+"id": "lVzpy5aZsh8",
+"title": "마른 뼈에도 생명을"
+},
+"en": {
+"id": "ok4R-rtJdKQ",
+"title": "Life for Dry Bones"
+},
+"refs": [
+[
+"ezekiel",
+37
+]
+],
+"verses": [
+"에스겔 37:1-14"
+]
+},
+{
+"ep": 99,
+"ko": {
+"id": "dIwUsf3sq38",
+"title": "생명의 강이 흐르는 곳"
+},
+"en": {
+"id": "j1u4qJAAGz4",
+"title": "Where the River of Life Flows"
+},
+"refs": [
+[
+"ezekiel",
+47
+]
+],
+"verses": [
+"에스겔 47:1-12"
+]
+},
+{
+"ep": 100,
+"ko": {
+"id": "d44VOrKkzCw",
+"title": "작은 결단을 지키는 믿음"
+},
+"en": {
+"id": "Ueff_uFAH5U",
+"title": "Faithful in the Small Decisions"
+},
+"refs": [
+[
+"daniel",
+1
+]
+],
+"verses": [
+"다니엘 1:8-17"
 ]
 },
 {
