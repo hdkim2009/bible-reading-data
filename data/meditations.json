@@ -1900,7 +1900,10 @@
 },
 {
 "ep": 92,
-"ko": null,
+"ko": {
+"id": "xLZYh1UIx8g",
+"title": "막힌 순간에도 부를 수 있는 하나님"
+},
 "en": {
 "id": "Kyff-YqoVTc",
 "title": "Call to God When the Way Is Closed"
@@ -2017,7 +2020,10 @@
 },
 {
 "ep": 98,
-"ko": null,
+"ko": {
+"id": "lVzpy5aZsh8",
+"title": "마른 뼈에도 생명을"
+},
 "en": {
 "id": "ok4R-rtJdKQ",
 "title": "Life for Dry Bones"
@@ -2054,7 +2060,10 @@
 },
 {
 "ep": 100,
-"ko": null,
+"ko": {
+"id": "d44VOrKkzCw",
+"title": "작은 결단을 지키는 믿음"
+},
 "en": {
 "id": "Ueff_uFAH5U",
 "title": "Faithful in the Small Decisions"
@@ -2067,6 +2076,186 @@
 ],
 "verses": [
 "다니엘 1:8-17"
+]
+},
+{
+"ep": 101,
+"ko": {
+"id": "cvuhiu4kuxI",
+"title": "위기에서도 이어진 기도"
+},
+"en": {
+"id": "PL8uLYqEG2c",
+"title": "Prayer That Continued Under Pressure"
+},
+"refs": [
+[
+"daniel",
+6
+]
+],
+"verses": [
+"다니엘 6:10-23"
+]
+},
+{
+"ep": 102,
+"ko": {
+"id": "G4AE4B4G0Fg",
+"title": "고난 너머의 소망"
+},
+"en": {
+"id": "3vye2mSIiI4",
+"title": "Hope Beyond Suffering"
+},
+"refs": [
+[
+"daniel",
+12
+]
+],
+"verses": [
+"다니엘 12:1-3"
+]
+},
+{
+"ep": 103,
+"ko": {
+"id": "hh1iVybPgOI",
+"title": "광야에서 다시 부르시는 사랑"
+},
+"en": {
+"id": "09Jt-TUkQlw",
+"title": "Love That Calls Us Back"
+},
+"refs": [
+[
+"hosea",
+2
+]
+],
+"verses": [
+"호세아 2:14-20"
+]
+},
+{
+"ep": 104,
+"ko": {
+"id": "Mhx05IYZE0c",
+"title": "제사보다 인애를 원하시는 하나님"
+},
+"en": {
+"id": "O8C_82ZoYso",
+"title": "Mercy Over Empty Ritual"
+},
+"refs": [
+[
+"hosea",
+6
+]
+],
+"verses": [
+"호세아 6:1-6"
+]
+},
+{
+"ep": 105,
+"ko": {
+"id": "hjjv74M_sOI",
+"title": "돌아오는 이를 기쁘게 사랑하시는 하나님"
+},
+"en": {
+"id": "_aKjgYjNv4Q",
+"title": "The Love That Welcomes Us Back"
+},
+"refs": [
+[
+"hosea",
+14
+]
+],
+"verses": [
+"호세아 14:1-7"
+]
+},
+{
+"ep": 106,
+"ko": {
+"id": "j5JtDUv38-o",
+"title": "형제의 환난을 기뻐하지 말라"
+},
+"en": {
+"id": "ZsoVuM4lxls",
+"title": "Do Not Rejoice at a Brother's Fall"
+},
+"refs": [
+[
+"obadiah",
+1
+]
+],
+"verses": [
+"오바댜 1:10-17"
+]
+},
+{
+"ep": 107,
+"ko": {
+"id": "ho-e5WtM7j8",
+"title": "내가 원치 않는 이에게도 베푸시는 자비"
+},
+"en": {
+"id": "gLv7laa5Dh8",
+"title": "Mercy for Those We Would Exclude"
+},
+"refs": [
+[
+"jonah",
+4
+]
+],
+"verses": [
+"요나 4:1-11"
+]
+},
+{
+"ep": 108,
+"ko": {
+"id": "AcsJmbL6s5g",
+"title": "정의와 인애, 겸손한 동행"
+},
+"en": {
+"id": "2ginuXTmLVA",
+"title": "Justice, Mercy, and Humble Walk"
+},
+"refs": [
+[
+"micah",
+6
+]
+],
+"verses": [
+"미가 6:6-8"
+]
+},
+{
+"ep": 109,
+"ko": {
+"id": "SdTFyVq4I7U",
+"title": "환난 날의 피난처"
+},
+"en": {
+"id": "eXcoqITzMnY",
+"title": "A Refuge in the Day of Trouble"
+},
+"refs": [
+[
+"nahum",
+1
+]
+],
+"verses": [
+"나훔 1:7-8"
 ]
 },
 {
