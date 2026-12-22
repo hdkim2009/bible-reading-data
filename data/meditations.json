@@ -2264,7 +2264,10 @@
 "id": "5UvQ48nAxac",
 "title": "열매가 없어도 붙드는 소망"
 },
-"en": null,
+"en": {
+"id": "yZ4JEqrdGfs",
+"title": "Hope When the Harvest Fails"
+},
 "refs": [
 [
 "habakkuk",
@@ -2281,7 +2284,10 @@
 "id": "a4okpx3vx9k",
 "title": "자기 백성으로 기뻐하시는 하나님"
 },
-"en": null,
+"en": {
+"id": "flHSdYljq1c",
+"title": "God Rejoices Over His People"
+},
 "refs": [
 [
 "zephaniah",
@@ -2307,6 +2313,40 @@
 ],
 "verses": [
 "학개 1:2-8"
+]
+},
+{
+"ep": 113,
+"ko": {
+"id": "eHPcz1VXy14",
+"title": "작은 시작을 이루시는 하나님의 영"
+},
+"en": null,
+"refs": [
+[
+"zechariah",
+4
+]
+],
+"verses": [
+"스가랴 4:6-10"
+]
+},
+{
+"ep": 114,
+"ko": {
+"id": "3C0Uzfcfqd4",
+"title": "아이와 노인이 함께 사는 회복"
+},
+"en": null,
+"refs": [
+[
+"zechariah",
+8
+]
+],
+"verses": [
+"스가랴 8:4-8"
 ]
 },
 {
