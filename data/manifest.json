@@ -1,5 +1,5 @@
 {
-"version": 1798040744,
+"version": 1798040919,
 "files": {
 "bible/1chronicles.json": "7a13dd808e625f01",
 "bible/1corinthians.json": "a80f3efc44e66a4d",
@@ -20,7 +20,7 @@
 "bible/3john.json": "d01bb53fb2c33e76",
 "bible/acts.json": "d43b4b95bb772e53",
 "bible/amos.json": "2b54f6762f7d437e",
-"bible/colossians.json": "c8dfa0133389177c",
+"bible/colossians.json": "9af5cacf2a14600b",
 "bible/daniel.json": "2833982de3c25499",
 "bible/deuteronomy.json": "d49a809289ffc5e5",
 "bible/ecclesiastes.json": "f86b6155ccf0e619",
@@ -67,7 +67,7 @@
 "bible/titus.json": "431be1ebd9d1b7be",
 "bible/zechariah.json": "4c5f2a149eaa090d",
 "bible/zephaniah.json": "b30a7c174b282a31",
-"books.json": "82b0864d5f042de9",
+"books.json": "5b8f0bbd17b119ba",
 "chrono.json": "cec963a5bf05bc8c",
 "en/1chronicles.json": "4b1a8de230b9b02a",
 "en/1corinthians.json": "7cc2f3ca7626f991",
