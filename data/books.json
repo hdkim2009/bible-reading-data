@@ -149,7 +149,7 @@
   "group": "역사서",
   "testament": "OT",
   "chapters": 25,
-  "video": "YM2pxc_OwTU",
+  "video": "NJ9kaJVW49M",
   "privacy": "public",
   "embeddable": true,
   "chapterTimes": 25,
@@ -643,11 +643,11 @@
   "group": "바울서신",
   "testament": "NT",
   "chapters": 4,
-  "video": "6Y-Erkzah5w",
-  "privacy": "public",
-  "embeddable": true,
-  "chapterTimes": 4,
-  "verseTimes": 4
+  "video": null,
+  "privacy": null,
+  "embeddable": false,
+  "chapterTimes": 0,
+  "verseTimes": 0
  },
  {
   "order": 51,
