@@ -240,7 +240,7 @@
   "group": "시가서",
   "testament": "OT",
   "chapters": 150,
-  "video": "H0tz-xWWz04",
+  "video": "Fy6skhDMnhw",
   "privacy": "public",
   "embeddable": true,
   "chapterTimes": 150,
@@ -734,11 +734,11 @@
   "group": "바울서신",
   "testament": "NT",
   "chapters": 1,
-  "video": null,
-  "privacy": null,
-  "embeddable": false,
-  "chapterTimes": 0,
-  "verseTimes": 0
+  "video": "L2vgUGeZVX0",
+  "privacy": "public",
+  "embeddable": true,
+  "chapterTimes": 1,
+  "verseTimes": 1
  },
  {
   "order": 58,
