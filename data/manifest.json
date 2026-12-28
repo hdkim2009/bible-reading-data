@@ -1,5 +1,5 @@
 {
-"version": 1798464477,
+"version": 1798464569,
 "files": {
 "bible/1chronicles.json": "78e6daa4bf0dc25c",
 "bible/1corinthians.json": "a80f3efc44e66a4d",
@@ -116,7 +116,7 @@
 "en/lamentations.json": "529680c9e872cbb1",
 "en/leviticus.json": "04b20bfb920ca486",
 "en/luke.json": "7826c2e3ae9e2f01",
-"en/malachi.json": "05074cc01f689d54",
+"en/malachi.json": "0614dd725d8d27c6",
 "en/mark.json": "fde81ecf02368a6d",
 "en/matthew.json": "dd94c6edeb58d4f7",
 "en/micah.json": "5f45abeae51cdaac",
