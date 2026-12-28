@@ -2580,7 +2580,10 @@
 },
 {
 "ep": 126,
-"ko": null,
+"ko": {
+"id": "Q4AoWPBqGuI",
+"title": "폭풍 속에서도 주님을 깨우다"
+},
 "en": {
 "id": "tnmuFNY0V-0",
 "title": "Wake the Lord in the Storm"
@@ -2614,7 +2617,10 @@
 },
 {
 "ep": 128,
-"ko": null,
+"ko": {
+"id": "2bUceF_2aKU",
+"title": "섬김으로 드러나는 참된 위대함"
+},
 "en": {
 "id": "dVcB6y_5cx4",
 "title": "True Greatness Through Service"
@@ -2631,7 +2637,10 @@
 },
 {
 "ep": 129,
-"ko": null,
+"ko": {
+"id": "HIVpVc20Fcs",
+"title": "멈춰 서서 부르짖는 사람을 외면하지 않으시는 예수님"
+},
 "en": {
 "id": "kiFNvnyLpxw",
 "title": "Jesus Stops for the One Who Cries Out"
