@@ -18,6 +18,7 @@
     #open { color: white; background: #315c45; }
     #copy { margin-top: 10px; color: #315c45; background: #eaf1ec; }
     .hint { margin-top: 18px; font-size: 13px; }
+    #store { display: block; margin-top: 10px; padding: 14px; border-radius: 12px; color: #315c45; text-decoration: underline; font-weight: 700; }
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -29,7 +30,8 @@
     <div class="code" id="code" aria-label="초대 코드"></div>
     <button id="open" type="button">앱에서 초대 열기</button>
     <button id="copy" type="button">초대 코드 복사</button>
-    <p class="hint" id="hint">앱이 열리지 않으면 초대 코드를 복사해 두세요. 앱 설치 후 공동체 읽기에서 이 코드를 입력하면 됩니다.</p>
+    <a id="store" href="https://play.google.com/store/apps/details?id=com.hearseethebible.app">앱 설치하기 (플레이 스토어)</a>
+    <p class="hint" id="hint">앱이 없으면 플레이 스토어로 넘어갑니다. 초대 코드는 버튼을 누를 때 복사해 두니, 설치한 뒤 앱을 열고 공동체 읽기 → 초대 코드로 들어가기에 붙여 넣으세요.</p>
     <section id="invalid" hidden>
       <p>초대 코드가 링크에 없습니다. 초대한 분에게 새 링크나 6자리 코드를 받아 주세요.</p>
     </section>
@@ -50,9 +52,17 @@
         invalid.hidden = false;
         return;
       }
+      const english = navigator.language.toLowerCase().startsWith('en');
       codeBox.textContent = code;
-      const appUrl = `hearseethebible://join?c=${encodeURIComponent(code)}`;
+      const storeUrl = 'https://play.google.com/store/apps/details?id=com.hearseethebible.app';
+      const android = /android/i.test(navigator.userAgent);
+      // 2026-12-29: 안드로이드는 intent 링크 — 앱이 있으면 앱을 열고, 없으면 플레이 스토어로 넘어간다
+      const appUrl = android
+        ? `intent://join?c=${encodeURIComponent(code)}#Intent;scheme=hearseethebible;package=com.hearseethebible.app;S.browser_fallback_url=${encodeURIComponent(storeUrl)};end`
+        : `hearseethebible://join?c=${encodeURIComponent(code)}`;
+      const copyQuiet = () => { try { navigator.clipboard.writeText(code); } catch (_) {} };
       openButton.addEventListener('click', () => {
+        copyQuiet(); // 스토어에서 설치한 뒤 붙여 넣도록 미리 복사
         let leftPage = false;
         const onVisibility = () => { if (document.hidden) leftPage = true; };
         document.addEventListener('visibilitychange', onVisibility, { once: true });
@@ -60,7 +70,9 @@
         window.setTimeout(() => {
           document.removeEventListener('visibilitychange', onVisibility);
           if (!leftPage && !document.hidden) {
-            openButton.textContent = '앱이 설치되어 있지 않으면 코드를 복사해 두세요';
+            // 앱도 스토어도 열리지 않았으면(일부 앱 안 브라우저) 스토어 주소로 직접 간다
+            if (android) location.href = storeUrl;
+            else openButton.textContent = english ? 'Copy the code and install the app' : '코드를 복사해 두고 앱을 설치해 주세요';
           }
         }, 1400);
       });
@@ -78,7 +90,6 @@
           copyButton.textContent = '복사했습니다';
         }
       });
-      const english = navigator.language.toLowerCase().startsWith('en');
       if (english) {
         document.documentElement.lang = 'en';
         document.title = 'Reading group invitation · Hear & See the Bible';
@@ -86,7 +97,8 @@
         document.getElementById('message').textContent = 'Use this code to join the reading group in the Hear & See the Bible app.';
         openButton.textContent = 'Open invitation in app';
         copyButton.textContent = 'Copy invite code';
-        document.getElementById('hint').textContent = 'If the app does not open, copy the code. After installing the app, enter it under Community reading.';
+        document.getElementById('hint').textContent = 'Without the app you will go to Google Play. The code is copied when you tap the button: after installing, open Community reading and paste it.';
+        document.getElementById('store').textContent = 'Install the app (Google Play)';
         invalid.querySelector('p').textContent = 'No invite code was found in this link. Ask the inviter for a new link or the 6-character code.';
       }
     })();
