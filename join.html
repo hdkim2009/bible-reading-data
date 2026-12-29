@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#315c45">
+  <title>공동체 읽기 초대 · 성경통독 챌린지</title>
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color: #20352a; background: #f5f7f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: min(100%, 460px); padding: 30px 24px; border-radius: 24px; background: white; box-shadow: 0 12px 38px #20352a18; text-align: center; }
+    .mark { width: 64px; height: 64px; margin: 0 auto 18px; border-radius: 20px; display: grid; place-items: center; background: #e7efe9; font-size: 32px; }
+    h1 { margin: 0; font-size: 24px; line-height: 1.35; }
+    p { margin: 12px 0; line-height: 1.65; color: #52645a; }
+    .code { margin: 22px 0 14px; padding: 16px; border: 1px solid #d9e4dc; border-radius: 14px; background: #f8faf8; font: 700 30px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; }
+    button { width: 100%; min-height: 50px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; cursor: pointer; }
+    #open { color: white; background: #315c45; }
+    #copy { margin-top: 10px; color: #315c45; background: #eaf1ec; }
+    .hint { margin-top: 18px; font-size: 13px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">📖</div>
+    <h1 id="title">공동체 읽기 초대</h1>
+    <p id="message">성경통독 챌린지 앱에서 초대 코드를 사용해 공동체에 참여하세요.</p>
+    <div class="code" id="code" aria-label="초대 코드"></div>
+    <button id="open" type="button">앱에서 초대 열기</button>
+    <button id="copy" type="button">초대 코드 복사</button>
+    <p class="hint" id="hint">앱이 열리지 않으면 초대 코드를 복사해 두세요. 앱 설치 후 공동체 읽기에서 이 코드를 입력하면 됩니다.</p>
+    <section id="invalid" hidden>
+      <p>초대 코드가 링크에 없습니다. 초대한 분에게 새 링크나 6자리 코드를 받아 주세요.</p>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const code = (params.get('c') || params.get('code') || '').trim().toUpperCase();
+      const valid = /^[A-Z0-9]{6}$/.test(code);
+      const codeBox = document.getElementById('code');
+      const openButton = document.getElementById('open');
+      const copyButton = document.getElementById('copy');
+      const invalid = document.getElementById('invalid');
+      if (!valid) {
+        codeBox.hidden = true;
+        openButton.hidden = true;
+        copyButton.hidden = true;
+        invalid.hidden = false;
+        return;
+      }
+      codeBox.textContent = code;
+      const appUrl = `hearseethebible://join?c=${encodeURIComponent(code)}`;
+      openButton.addEventListener('click', () => {
+        let leftPage = false;
+        const onVisibility = () => { if (document.hidden) leftPage = true; };
+        document.addEventListener('visibilitychange', onVisibility, { once: true });
+        location.href = appUrl;
+        window.setTimeout(() => {
+          document.removeEventListener('visibilitychange', onVisibility);
+          if (!leftPage && !document.hidden) {
+            openButton.textContent = '앱이 설치되어 있지 않으면 코드를 복사해 두세요';
+          }
+        }, 1400);
+      });
+      copyButton.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(code);
+          copyButton.textContent = '복사했습니다';
+        } catch (_) {
+          const field = document.createElement('textarea');
+          field.value = code;
+          document.body.appendChild(field);
+          field.select();
+          document.execCommand('copy');
+          field.remove();
+          copyButton.textContent = '복사했습니다';
+        }
+      });
+      const english = navigator.language.toLowerCase().startsWith('en');
+      if (english) {
+        document.documentElement.lang = 'en';
+        document.title = 'Reading group invitation · Hear & See the Bible';
+        document.getElementById('title').textContent = 'Reading group invitation';
+        document.getElementById('message').textContent = 'Use this code to join the reading group in the Hear & See the Bible app.';
+        openButton.textContent = 'Open invitation in app';
+        copyButton.textContent = 'Copy invite code';
+        document.getElementById('hint').textContent = 'If the app does not open, copy the code. After installing the app, enter it under Community reading.';
+        invalid.querySelector('p').textContent = 'No invite code was found in this link. Ask the inviter for a new link or the 6-character code.';
+      }
+    })();
+  </script>
+</body>
+</html>
