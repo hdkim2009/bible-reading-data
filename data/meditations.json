@@ -2600,7 +2600,10 @@
 },
 {
 "ep": 127,
-"ko": null,
+"ko": {
+"id": "crVBsu_9YAA",
+"title": "자기를 부인하고 예수의 길을 따르기"
+},
 "en": {
 "id": "G1gT9E2QV_8",
 "title": "Deny Yourself and Follow Jesus"
