@@ -2660,7 +2660,10 @@
 },
 {
 "ep": 130,
-"ko": null,
+"ko": {
+"id": "O9lJePKDpzk",
+"title": "낮은 자를 돌보시는 하나님의 뒤집힌 나라"
+},
 "en": {
 "id": "1LRUb1pGosI",
 "title": "God Lifts Up the Lowly"
@@ -2677,7 +2680,10 @@
 },
 {
 "ep": 131,
-"ko": null,
+"ko": {
+"id": "OnYyzzbd9o8",
+"title": "이웃 사랑은 경계를 넘어 행동한다"
+},
 "en": {
 "id": "HNO0MP5AWcc",
 "title": "Love Your Neighbor Across Boundaries"
@@ -2694,7 +2700,10 @@
 },
 {
 "ep": 132,
-"ko": null,
+"ko": {
+"id": "kHx9GQYDdCU",
+"title": "돌아오는 자를 기다리는 아버지의 마음"
+},
 "en": {
 "id": "EnFq1NP-c24",
 "title": "The Father Who Waits for His Child"
