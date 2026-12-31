@@ -1,6 +1,16 @@
 [
 {
 "ep": 1,
+"ko": null,
+"en": {
+"id": "oXmyH3SOnUo",
+"title": "From Abram to Abraham, the Father of Faith"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 1,
 "ko": {
 "id": "Nn7XqoPnTp4",
 "title": "믿음의 조상 아브라함"
@@ -63,6 +73,16 @@
 "창세기 22:1–14",
 "창세기 15:1–6"
 ]
+},
+{
+"ep": 2,
+"ko": null,
+"en": {
+"id": "rhHK0jVavTI",
+"title": "Jacob, the Birthright, and the Blessing"
+},
+"refs": [],
+"verses": []
 },
 {
 "ep": 2,
