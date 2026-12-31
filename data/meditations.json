@@ -4,7 +4,17 @@
 "ko": null,
 "en": {
 "id": "oXmyH3SOnUo",
-"title": "From Abram to Abraham, the Father of Faith"
+"title": "Abraham, Father of Faith"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 1,
+"ko": null,
+"en": {
+"id": "SG196cSE4Sc",
+"title": "Abraham, Father of Faith"
 },
 "refs": [],
 "verses": []
@@ -16,8 +26,8 @@
 "title": "믿음의 조상 아브라함"
 },
 "en": {
-"id": "SG196cSE4Sc",
-"title": "From Abram to Abraham, the Father of Faith"
+"id": "zqilTHVI2pw",
+"title": "Abraham, Father of Faith"
 },
 "refs": [
 [
@@ -79,7 +89,17 @@
 "ko": null,
 "en": {
 "id": "rhHK0jVavTI",
-"title": "Jacob, the Birthright, and the Blessing"
+"title": "A Bowl of Stew and a Birthright"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 2,
+"ko": null,
+"en": {
+"id": "XUUO3FvbEZE",
+"title": "A Bowl of Stew and a Birthright"
 },
 "refs": [],
 "verses": []
@@ -91,8 +111,8 @@
 "title": "팥죽 한 그릇과 장자의 명분"
 },
 "en": {
-"id": "XUUO3FvbEZE",
-"title": "Jacob, the Birthright, and the Blessing"
+"id": "C94yV8fDuOM",
+"title": "A Bowl of Stew and a Birthright"
 },
 "refs": [
 [
@@ -124,7 +144,17 @@
 "ko": null,
 "en": {
 "id": "LlYItTCqoNo",
-"title": "Is God's Plan for My Life Already Set?"
+"title": "Our Choices and God’s Plan"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 3,
+"ko": null,
+"en": {
+"id": "GmrRKS9h7Ro",
+"title": "Our Choices and God’s Plan"
 },
 "refs": [],
 "verses": []
@@ -136,8 +166,8 @@
 "title": "나의 선택과 하나님의 계획"
 },
 "en": {
-"id": "GmrRKS9h7Ro",
-"title": "Is God's Plan for My Life Already Set?"
+"id": "u_Z5pczaLFw",
+"title": "Our Choices and God’s Plan"
 },
 "refs": [
 [
@@ -171,7 +201,17 @@
 "ko": null,
 "en": {
 "id": "FhbV0r03WLw",
-"title": "Why Does God Say \"Let Us Make Mankind in Our Image\"?"
+"title": "Created in God’s Image"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 4,
+"ko": null,
+"en": {
+"id": "yRsTz75jBfw",
+"title": "Created in God’s Image"
 },
 "refs": [],
 "verses": []
@@ -183,8 +223,8 @@
 "title": "하나님의 형상으로 지음 받은 사람"
 },
 "en": {
-"id": "yRsTz75jBfw",
-"title": "Why Does God Say \"Let Us Make Mankind in Our Image\"?"
+"id": "Y0RPCO-24Ag",
+"title": "Created in God’s Image"
 },
 "refs": [
 [
@@ -207,7 +247,17 @@
 "ko": null,
 "en": {
 "id": "ESQhrPqkMIU",
-"title": "Is the Trinity Biblical?"
+"title": "How Scripture Speaks of God"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 5,
+"ko": null,
+"en": {
+"id": "cLi-dnu8hao",
+"title": "How Scripture Speaks of God"
 },
 "refs": [],
 "verses": []
@@ -219,8 +269,8 @@
 "title": "성경은 하나님을 어떻게 증언할까"
 },
 "en": {
-"id": "cLi-dnu8hao",
-"title": "Is the Trinity Biblical?"
+"id": "YhY650LC4Lw",
+"title": "How Scripture Speaks of God"
 },
 "refs": [
 [
@@ -256,7 +306,17 @@
 "ko": null,
 "en": {
 "id": "Sb43kXpd5Y0",
-"title": "광야 길, 가까운 길 대신"
+"title": "The Longer Wilderness Road"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 6,
+"ko": null,
+"en": {
+"id": "R9R_oP4XSHQ",
+"title": "The Longer Wilderness Road"
 },
 "refs": [],
 "verses": []
@@ -267,7 +327,10 @@
 "id": "BLIb9OB-B7Y",
 "title": "광야 길, 가까운 길 대신"
 },
-"en": null,
+"en": {
+"id": "E07QoCtALtE",
+"title": "The Longer Wilderness Road"
+},
 "refs": [
 [
 "exodus",
@@ -295,7 +358,17 @@
 "ko": null,
 "en": {
 "id": "Z4dROsi8Z4g",
-"title": "Do Christians Still Need to Keep the Ten Commandments?"
+"title": "Reading the Ten Commandments Today"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 7,
+"ko": null,
+"en": {
+"id": "nvAM2OEJ0Jk",
+"title": "Reading the Ten Commandments Today"
 },
 "refs": [],
 "verses": []
@@ -307,8 +380,8 @@
 "title": "십계명, 오늘 어떻게 읽을까"
 },
 "en": {
-"id": "nvAM2OEJ0Jk",
-"title": "Do Christians Still Need to Keep the Ten Commandments?"
+"id": "SqlMRTbi0Eg",
+"title": "Reading the Ten Commandments Today"
 },
 "refs": [
 [
@@ -335,7 +408,17 @@
 "ko": null,
 "en": {
 "id": "uTe9mMFoo4k",
-"title": "Why Did God Give Manna One Day at a Time?"
+"title": "Manna for Each Day"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 8,
+"ko": null,
+"en": {
+"id": "_HWsQDk1g6k",
+"title": "Manna for Each Day"
 },
 "refs": [],
 "verses": []
@@ -347,8 +430,8 @@
 "title": "날마다 주신 만나"
 },
 "en": {
-"id": "_HWsQDk1g6k",
-"title": "Why Did God Give Manna One Day at a Time?"
+"id": "Qr-lBwvuoS8",
+"title": "Manna for Each Day"
 },
 "refs": [
 [
@@ -374,7 +457,17 @@
 "ko": null,
 "en": {
 "id": "jlxV-gCwgQE",
-"title": "Why Did God Require Blood Sacrifices?"
+"title": "Blood and Life in Sacrifice"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 9,
+"ko": null,
+"en": {
+"id": "Ezlsqj9XO4s",
+"title": "Blood and Life in Sacrifice"
 },
 "refs": [],
 "verses": []
@@ -386,8 +479,8 @@
 "title": "제사에 등장하는 피의 의미"
 },
 "en": {
-"id": "Ezlsqj9XO4s",
-"title": "Why Did God Require Blood Sacrifices?"
+"id": "r-RVf6gzHEs",
+"title": "Blood and Life in Sacrifice"
 },
 "refs": [
 [
@@ -415,7 +508,17 @@
 "ko": null,
 "en": {
 "id": "z4w40XufLtM",
-"title": "The Mystery of God's Forgiveness"
+"title": "The Sin Offering and Forgiveness"
+},
+"refs": [],
+"verses": []
+},
+{
+"ep": 10,
+"ko": null,
+"en": {
+"id": "6ja7zbJ_Uw8",
+"title": "The Sin Offering and Forgiveness"
 },
 "refs": [],
 "verses": []
@@ -427,8 +530,8 @@
 "title": "속죄제와 용서의 길"
 },
 "en": {
-"id": "6ja7zbJ_Uw8",
-"title": "The Mystery of God's Forgiveness"
+"id": "_av6skw6Ojs",
+"title": "The Sin Offering and Forgiveness"
 },
 "refs": [
 [
