@@ -354,7 +354,10 @@
 "id": "c15TusR3Upg",
 "title": "십자가와 새 언약"
 },
-"en": null,
+"en": {
+"id": "XXkD_Vz2lJ4",
+"title": "Forgiveness Won at the Cross"
+},
 "refs": [
 [
 "jeremiah",
@@ -385,7 +388,10 @@
 "id": "8nk1ZU25TD0",
 "title": "미디안의 시간, 모세의 부르심"
 },
-"en": null,
+"en": {
+"id": "fxkXFi0hzi0",
+"title": "Why Did God Wait 40 Years for Moses?"
+},
 "refs": [
 [
 "exodus",
@@ -420,7 +426,10 @@
 "id": "gUaU6AsGdgg",
 "title": "음식 규례와 정결의 뜻"
 },
-"en": null,
+"en": {
+"id": "l22pVZPncmI",
+"title": "Are Leviticus’ Food Laws Still Binding?"
+},
 "refs": [
 [
 "leviticus",
@@ -452,12 +461,410 @@
 ]
 },
 {
+"ep": 14,
+"ko": {
+"id": "-DUHyrtqqbQ",
+"title": "제물에는 왜 소금을 넣었을까?"
+},
+"en": {
+"id": "g3-Kplj1BOs",
+"title": "Why Did God Require Salt?"
+},
+"refs": [
+[
+"leviticus",
+2
+]
+],
+"verses": [
+"레위기 2:13",
+"마태복음 5:13"
+]
+},
+{
+"ep": 15,
+"ko": {
+"id": "MjKPg6fDZow",
+"title": "하나님은 왜 지성소에 들어가는 것을 금하셨을까?"
+},
+"en": {
+"id": "2xT13bPDGbQ",
+"title": "Why Did God Restrict Entry to the Holy of Holies?"
+},
+"refs": [
+[
+"leviticus",
+16
+],
+[
+"hebrews",
+10
+]
+],
+"verses": [
+"레위기 16:2",
+"히브리서 10:19-20"
+]
+},
+{
+"ep": 16,
+"ko": {
+"id": "4YK5x-SOdIw",
+"title": "가나안을 눈앞에 두고 들어가지 못한 모세의 실수?"
+},
+"en": {
+"id": "sWs_lXVXBMY",
+"title": "Moses’ Mistake at the Edge of Canaan?"
+},
+"refs": [
+[
+"numbers",
+20
+]
+],
+"verses": [
+"민수기 20:8-12"
+]
+},
+{
+"ep": 17,
+"ko": {
+"id": "_0tXoNggcEo",
+"title": "평생 헌신한 모세의 간절한 가나안 입성을 거절하신 이유?"
+},
+"en": {
+"id": "hUClVlyBeOs",
+"title": "Why Was Moses’ Prayer to Enter Canaan Denied?"
+},
+"refs": [
+[
+"deuteronomy",
+3
+],
+[
+"deuteronomy",
+34
+]
+],
+"verses": [
+"신명기 3:23-27",
+"신명기 34:4"
+]
+},
+{
+"ep": 18,
+"ko": {
+"id": "pKGzFP27QpU",
+"title": "모세의 후계자 여호수아는 달랐다"
+},
+"en": {
+"id": "Mo5oM6Jl4R8",
+"title": "Joshua, Moses’ Successor, Was Different"
+},
+"refs": [
+[
+"numbers",
+27
+],
+[
+"joshua",
+1
+]
+],
+"verses": [
+"민수기 27:18",
+"여호수아 1:9"
+]
+},
+{
+"ep": 19,
+"ko": {
+"id": "n2n6sBDVO1k",
+"title": "내 죄를 짊어지고 홀로 버림받은 아사셀 염소, 그리고 예수님"
+},
+"en": {
+"id": "ufy2JI2n-i4",
+"title": "The Scapegoat Who Bore Our Sin Alone—and Jesus"
+},
+"refs": [
+[
+"leviticus",
+16
+]
+],
+"verses": [
+"레위기 16:21-22",
+"이사야 53:6"
+]
+},
+{
+"ep": 20,
+"ko": {
+"id": "9OQCwmucWvI",
+"title": "AI 시대, 뒤처질까 봐 하루도 쉬지 못하는 당신에게"
+},
+"en": {
+"id": "_SxqBgNXJNY",
+"title": "To You Afraid of Falling Behind in the Age of AI"
+},
+"refs": [
+[
+"leviticus",
+23
+],
+[
+"exodus",
+20
+]
+],
+"verses": [
+"출애굽기 20:8-10",
+"마태복음 11:28"
+]
+},
+{
+"ep": 21,
+"ko": {
+"id": "u0J_gBhI0zo",
+"title": "주일 예배만 잘 드리면 거룩한 걸까요? 레위기가 말하는 진짜 거룩"
+},
+"en": {
+"id": "AYXRKRRme6s",
+"title": "Is Sunday Worship Enough to Be Holy? Leviticus on True Holiness"
+},
+"refs": [
+[
+"leviticus",
+19
+]
+],
+"verses": [
+"레위기 19:2",
+"베드로전서 1:15-16"
+]
+},
+{
+"ep": 22,
+"ko": {
+"id": "vjw6L9uUHZk",
+"title": "레위기 제사가 알려주는 진짜 회개의 무게"
+},
+"en": {
+"id": "_p8PGN7qQJc",
+"title": "The True Weight of Repentance in Leviticus"
+},
+"refs": [
+[
+"leviticus",
+5
+],
+[
+"leviticus",
+6
+]
+],
+"verses": [
+"레위기 6:4-5",
+"요한일서 1:9"
+]
+},
+{
+"ep": 23,
+"ko": {
+"id": "Er75GxiRvYw",
+"title": "고라의 반역, 거룩함 뒤에 숨은 탐욕"
+},
+"en": {
+"id": "Eo1QN-WnljI",
+"title": "Korah’s Rebellion: Greed Behind Righteousness"
+},
+"refs": [
+[
+"numbers",
+16
+]
+],
+"verses": [
+"민수기 16:9-10"
+]
+},
+{
+"ep": 24,
+"ko": {
+"id": "TxLEter7kZ4",
+"title": "불뱀에 물린 백성을 살린 하나님의 뜻밖의 방법"
+},
+"en": {
+"id": "cKqhoF7VlJ8",
+"title": "The Bronze Serpent: Trust God’s Way"
+},
+"refs": [
+[
+"numbers",
+21
+]
+],
+"verses": [
+"민수기 21:8-9",
+"요한복음 3:14-15"
+]
+},
+{
+"ep": 25,
+"ko": {
+"id": "8Ccp3rrRlvw",
+"title": "당신도 영적 소경 발람은 아닌가요?"
+},
+"en": {
+"id": "deDUOFDw2xI",
+"title": "Are You Spiritually Blind Like Balaam?"
+},
+"refs": [
+[
+"numbers",
+22
+]
+],
+"verses": [
+"민수기 22:31"
+]
+},
+{
+"ep": 26,
+"ko": {
+"id": "Ya3xNshsAhw",
+"title": "12정탐꾼의 시선, 당신은 무엇을 봅니까?"
+},
+"en": {
+"id": "gTReZ5aU-6o",
+"title": "What Do You See? The Twelve Spies' Report"
+},
+"refs": [
+[
+"numbers",
+13
+],
+[
+"numbers",
+14
+]
+],
+"verses": [
+"민수기 13:30",
+"민수기 14:8-9"
+]
+},
+{
+"ep": 27,
+"ko": {
+"id": "5kzdCgUVA1M",
+"title": "예배가 무거운 이유, 의무인가 사랑인가?"
+},
+"en": {
+"id": "gkgY4h5R-jk",
+"title": "When Worship Feels Like a Burden: Duty or Love?"
+},
+"refs": [
+[
+"deuteronomy",
+6
+]
+],
+"verses": [
+"신명기 6:5"
+]
+},
+{
+"ep": 28,
+"ko": {
+"id": "A_y2nHBcbEQ",
+"title": "모세의 오래된 경고, 풍요가 낳은 망각"
+},
+"en": {
+"id": "KJYeCfvvq5M",
+"title": "Moses' Ancient Warning: Forgetting God in Prosperity"
+},
+"refs": [
+[
+"deuteronomy",
+8
+]
+],
+"verses": [
+"신명기 8:11-14"
+]
+},
+{
+"ep": 29,
+"ko": {
+"id": "b-_CFURQ1Ew",
+"title": "아직도 하나님의 기적을 기다리고 있나요? (마라의 쓴 물)"
+},
+"en": {
+"id": "-HA_K1ZE8T4",
+"title": "Are You Still Waiting for God's Miracle?"
+},
+"refs": [
+[
+"exodus",
+15
+]
+],
+"verses": [
+"출애굽기 15:25-26"
+]
+},
+{
+"ep": 30,
+"ko": {
+"id": "h49KJpASvlQ",
+"title": "매일 성경을 펴지 않으면 영혼에 벌어지는 일 (만나의 경고)"
+},
+"en": {
+"id": "-3IJWRerFyc",
+"title": "The Terrifying Reason Your Soul Is Starving"
+},
+"refs": [
+[
+"exodus",
+16
+]
+],
+"verses": [
+"출애굽기 16:4",
+"마태복음 4:4"
+]
+},
+{
+"ep": 31,
+"ko": {
+"id": "zQgTK0racbI",
+"title": "막막하고 두려운 밤, 하나님이 하신 말씀 (강하고 담대하라)"
+},
+"en": {
+"id": "OaDNuKCWzrM",
+"title": "When God Says, Be Strong and Courageous"
+},
+"refs": [
+[
+"joshua",
+1
+]
+],
+"verses": [
+"여호수아 1:9"
+]
+},
+{
 "ep": 32,
 "ko": {
 "id": "idV3Ft7JifE",
 "title": "당신 안의 금송아지는 무엇인가요? (출애굽기 32장)"
 },
-"en": null,
+"en": {
+"id": "Vn9g78CJ5k0",
+"title": "What Is the Golden Calf Inside You?"
+},
 "refs": [
 [
 "exodus",
@@ -473,12 +880,35 @@
 ]
 },
 {
+"ep": 33,
+"ko": {
+"id": "Sw4qKqLvKlM",
+"title": "믿음으로 내딛는 한 걸음 (여호수아 3장)"
+},
+"en": {
+"id": "zohlNr9rm34",
+"title": "One Step in Faith (Joshua 3)"
+},
+"refs": [
+[
+"joshua",
+3
+]
+],
+"verses": [
+"여호수아 3:15-17"
+]
+},
+{
 "ep": 34,
 "ko": {
 "id": "2xRvjfJxt0w",
 "title": "침묵 속의 순종 (여호수아 6장)"
 },
-"en": null,
+"en": {
+"id": "E-h72WZqeok",
+"title": "Obedience in Silence (Joshua 6)"
+},
 "refs": [
 [
 "joshua",
@@ -524,7 +954,10 @@
 "id": "Xp2yrY7CM1I",
 "title": "약점을 은혜로 바꾸시는 손길 (사사기 3장)"
 },
-"en": null,
+"en": {
+"id": "dLwRWng7mls",
+"title": "When My Fatal Weakness Becomes a Weapon (Judges 3)"
+},
 "refs": [
 [
 "judges",
@@ -548,7 +981,10 @@
 "id": "GOolZMdMTzI",
 "title": "부족한 나를 큰 용사라 부르신 이유"
 },
-"en": null,
+"en": {
+"id": "FBUS5FHvR-8",
+"title": "The Voice Calling You Out of Hiding"
+},
 "refs": [
 [
 "judges",
@@ -562,10 +998,33 @@
 ]
 },
 {
-"ep": 39,
-"ko": null,
+"ep": 38,
+"ko": {
+"id": "NGjcNj1qXE8",
+"title": "인생의 갈림길에서 룻이 선택한 것"
+},
 "en": {
-"id": "6f0Wsmhy46o",
+"id": "0ASLeg2zl80",
+"title": "Ruth at the Crossroads"
+},
+"refs": [
+[
+"ruth",
+1
+]
+],
+"verses": [
+"룻기 1:16"
+]
+},
+{
+"ep": 39,
+"ko": {
+"id": "-xwbid2roG0",
+"title": "순종이 제사보다 나은 이유"
+},
+"en": {
+"id": "ALcNatbU13A",
 "title": "Better Than Sacrifice"
 },
 "refs": [
@@ -576,6 +1035,26 @@
 ],
 "verses": [
 "사무엘상 15:22"
+]
+},
+{
+"ep": 40,
+"ko": {
+"id": "URVI4lFDblk",
+"title": "외모가 아닌 중심을 보시는 하나님"
+},
+"en": {
+"id": "_Ziel3NvBVs",
+"title": "God Looks at the Heart"
+},
+"refs": [
+[
+"1samuel",
+16
+]
+],
+"verses": [
+"사무엘상 16:7"
 ]
 },
 {
@@ -1438,10 +1917,313 @@
 ]
 },
 {
-"ep": 100,
-"ko": null,
+"ep": 83,
+"ko": {
+"id": "A6LKgz_N-u8",
+"title": "두려워 말라 내가 너와 함께 함이니라"
+},
 "en": {
-"id": "Ueff_uFAH5U",
+"id": "6aUzldNONF8",
+"title": "Do Not Fear, for I Am with You"
+},
+"refs": [
+[
+"isaiah",
+41
+]
+],
+"verses": [
+"이사야 41:10"
+]
+},
+{
+"ep": 84,
+"ko": {
+"id": "2DVhDJAVzj0",
+"title": "광야에 길과 사막에 강을"
+},
+"en": {
+"id": "ommq_HwdeQA",
+"title": "A Way in the Wilderness"
+},
+"refs": [
+[
+"isaiah",
+43
+]
+],
+"verses": [
+"이사야 43:19"
+]
+},
+{
+"ep": 85,
+"ko": {
+"id": "qLkrqGiykQY",
+"title": "새 힘을 얻으리니"
+},
+"en": {
+"id": "utKGMPg4MU0",
+"title": "They Will Renew Their Strength"
+},
+"refs": [
+[
+"isaiah",
+40
+]
+],
+"verses": [
+"이사야 40:31"
+]
+},
+{
+"ep": 86,
+"ko": {
+"id": "DwbOG57leKU",
+"title": "일어나라 빛을 발하라"
+},
+"en": {
+"id": "f3AvCqq9jVE",
+"title": "Arise, Shine"
+},
+"refs": [
+[
+"isaiah",
+60
+]
+],
+"verses": [
+"이사야 60:1"
+]
+},
+{
+"ep": 87,
+"ko": {
+"id": "3trXj-OA9RY",
+"title": "그가 찔림은 우리의 허물을 인함이요"
+},
+"en": {
+"id": "h4DAl23hELE",
+"title": "Pierced for Our Transgressions"
+},
+"refs": [
+[
+"isaiah",
+53
+]
+],
+"verses": [
+"이사야 53:5"
+]
+},
+{
+"ep": 88,
+"ko": {
+"id": "9Y3HO7I3B_g",
+"title": "부족해도 함께하시는 하나님"
+},
+"en": {
+"id": "Hnc6tR5Or3Q",
+"title": "I Am With You"
+},
+"refs": [
+[
+"jeremiah",
+1
+]
+],
+"verses": [
+"예레미야 1:4-8"
+]
+},
+{
+"ep": 89,
+"ko": {
+"id": "4CoTZWGy6t8",
+"title": "가뭄에도 마르지 않는 나무처럼"
+},
+"en": {
+"id": "NkrN0ppPPJI",
+"title": "Rooted Through the Drought"
+},
+"refs": [
+[
+"jeremiah",
+17
+]
+],
+"verses": [
+"예레미야 17:7-8"
+]
+},
+{
+"ep": 90,
+"ko": {
+"id": "LbCJ2QxeOqk",
+"title": "기다림 속에서 붙드는 소망"
+},
+"en": {
+"id": "isZ7mvLvdNI",
+"title": "Hope in the Waiting"
+},
+"refs": [
+[
+"jeremiah",
+29
+]
+],
+"verses": [
+"예레미야 29:10-14"
+]
+},
+{
+"ep": 91,
+"ko": {
+"id": "ZE5gLlQ31ng",
+"title": "영원한 사랑으로 새롭게 하시는 하나님"
+},
+"en": {
+"id": "6POo2W99cIs",
+"title": "Renewed by Everlasting Love"
+},
+"refs": [
+[
+"jeremiah",
+31
+]
+],
+"verses": [
+"예레미야 31:3"
+]
+},
+{
+"ep": 92,
+"ko": {
+"id": "AHuoYbxnSlE",
+"title": "막힌 순간에도 부를 수 있는 하나님"
+},
+"en": {
+"id": "UKOzChTKcyA",
+"title": "Call to God When the Way Is Closed"
+},
+"refs": [
+[
+"jeremiah",
+33
+]
+],
+"verses": [
+"예레미야 33:1-3"
+]
+},
+{
+"ep": 93,
+"ko": {
+"id": "oZ1LMdm9Go0",
+"title": "아침마다 새로운 긍휼"
+},
+"en": {
+"id": "lVX7JQVH_Aw",
+"title": "New Every Morning"
+},
+"refs": [
+[
+"lamentations",
+3
+]
+],
+"verses": [
+"예레미야애가 3:21-23"
+]
+},
+{
+"ep": 94,
+"ko": {
+"id": "qJWlTfa1vtk",
+"title": "우리를 돌이키사 새롭게 하소서"
+},
+"en": {
+"id": "hHZzxSg_EyA",
+"title": "Turn Us Back and Renew Us"
+},
+"refs": [
+[
+"lamentations",
+5
+]
+],
+"verses": [
+"예레미야애가 5:19-21"
+]
+},
+{
+"ep": 95,
+"ko": {
+"id": "emQ9ubL24x0",
+"title": "파수꾼의 사명"
+},
+"en": {
+"id": "jHj08I-g6uA",
+"title": "The Watchman's Calling"
+},
+"refs": [
+[
+"ezekiel",
+3
+]
+],
+"verses": [
+"에스겔 3:16-21"
+]
+},
+{
+"ep": 96,
+"ko": {
+"id": "zyiJKHaUlVA",
+"title": "돌이켜 살라"
+},
+"en": {
+"id": "NZLzrgnMwY8",
+"title": "Turn and Live"
+},
+"refs": [
+[
+"ezekiel",
+18
+]
+],
+"verses": [
+"에스겔 18:30-32"
+]
+},
+{
+"ep": 97,
+"ko": {
+"id": "IkIHVWZ72Hg",
+"title": "잃은 양을 찾으시는 목자"
+},
+"en": {
+"id": "VtEibHxgEkc",
+"title": "The Shepherd Who Seeks the Lost"
+},
+"refs": [
+[
+"ezekiel",
+34
+]
+],
+"verses": [
+"에스겔 34:11-16"
+]
+},
+{
+"ep": 100,
+"ko": {
+"id": "YNLhrT5lcU4",
+"title": "작은 결단을 지키는 믿음"
+},
+"en": {
+"id": "2Rw0T7FpnoQ",
 "title": "Faithful in the Small Decisions"
 },
 "refs": [
@@ -1452,6 +2234,26 @@
 ],
 "verses": [
 "다니엘 1:8-17"
+]
+},
+{
+"ep": 101,
+"ko": {
+"id": "SvR29lCmOqw",
+"title": "위기에서도 이어진 기도"
+},
+"en": {
+"id": "Km0sifx3Adc",
+"title": "Prayer That Continued Under Pressure"
+},
+"refs": [
+[
+"daniel",
+6
+]
+],
+"verses": [
+"다니엘 6:10-23"
 ]
 },
 {
@@ -1935,8 +2737,211 @@
 ]
 },
 {
+"ep": 126,
+"ko": {
+"id": "Jelel5j8Ld8",
+"title": "폭풍 속에서도 주님을 깨우다"
+},
+"en": {
+"id": "M7rm_m_McRQ",
+"title": "Wake the Lord in the Storm"
+},
+"refs": [
+[
+"mark",
+4
+]
+],
+"verses": [
+"마가복음 4:35–41"
+]
+},
+{
+"ep": 127,
+"ko": {
+"id": "gt7bKN1unF0",
+"title": "자기를 부인하고 예수의 길을 따르기"
+},
+"en": {
+"id": "5DFJomLWuFA",
+"title": "Deny Yourself and Follow Jesus"
+},
+"refs": [
+[
+"mark",
+8
+]
+],
+"verses": [
+"마가복음 8:34–38"
+]
+},
+{
+"ep": 128,
+"ko": {
+"id": "AWhZeQ9Kp8I",
+"title": "섬김으로 드러나는 참된 위대함"
+},
+"en": {
+"id": "hSrNb_FA-6E",
+"title": "True Greatness Through Service"
+},
+"refs": [
+[
+"mark",
+10
+]
+],
+"verses": [
+"마가복음 10:42–45"
+]
+},
+{
+"ep": 129,
+"ko": {
+"id": "tNT3pEHOfhU",
+"title": "멈춰 서서 부르짖는 사람을 외면하지 않으시는 예수님"
+},
+"en": {
+"id": "H5Hoe8djM6o",
+"title": "Jesus Stops for the One Who Cries Out"
+},
+"refs": [
+[
+"mark",
+10
+]
+],
+"verses": [
+"마가복음 10:46–52"
+]
+},
+{
+"ep": 130,
+"ko": {
+"id": "qA85HDiaINc",
+"title": "낮은 자를 돌보시는 하나님의 뒤집힌 나라"
+},
+"en": {
+"id": "ElRlTwm8IAM",
+"title": "God Lifts Up the Lowly"
+},
+"refs": [
+[
+"luke",
+1
+]
+],
+"verses": [
+"누가복음 1:46–55"
+]
+},
+{
+"ep": 131,
+"ko": {
+"id": "vttVbw9b7T4",
+"title": "이웃 사랑은 경계를 넘어 행동한다"
+},
+"en": {
+"id": "qerhIjX4AJE",
+"title": "Love Your Neighbor Across Boundaries"
+},
+"refs": [
+[
+"luke",
+10
+]
+],
+"verses": [
+"누가복음 10:25–37"
+]
+},
+{
+"ep": 132,
+"ko": {
+"id": "f0j3BUJxedg",
+"title": "돌아오는 자를 기다리는 아버지의 마음"
+},
+"en": {
+"id": "RXnZy5ZoKno",
+"title": "The Father Who Waits for His Child"
+},
+"refs": [
+[
+"luke",
+15
+]
+],
+"verses": [
+"누가복음 15:11–32"
+]
+},
+{
+"ep": 133,
+"ko": {
+"id": "ruWl1AX7J_g",
+"title": "삭개오를 찾아오신 예수님과 삶의 변화"
+},
+"en": {
+"id": "DBjUvUi5qBE",
+"title": "Jesus Sees Zacchaeus"
+},
+"refs": [
+[
+"luke",
+19
+]
+],
+"verses": [
+"누가복음 19:1–10"
+]
+},
+{
+"ep": 134,
+"ko": {
+"id": "Kc9mjZsVfHE",
+"title": "낙심한 길 위에서 다시 열리는 말씀"
+},
+"en": {
+"id": "F3rFVNZc2JY",
+"title": "Hope on the Road to Emmaus"
+},
+"refs": [
+[
+"luke",
+24
+]
+],
+"verses": [
+"누가복음 24:13–35"
+]
+},
+{
+"ep": 135,
+"ko": {
+"id": "AZ097hKT6qQ",
+"title": "우리 가운데 오신 말씀"
+},
+"en": {
+"id": "l_PTSNkPElU",
+"title": "The Word Dwelt Among Us"
+},
+"refs": [
+[
+"john",
+1
+]
+],
+"verses": [
+"요한복음 1:1–14"
+]
+},
+{
 "ep": 136,
-"ko": null,
+"ko": {
+"id": "AoO4eApPS9o",
+"title": "새 생명과 세상을 향한 하나님의 사랑"
+},
 "en": {
 "id": "CExK9hTSBqI",
 "title": "New Life and God's Love for the World"
