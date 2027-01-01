@@ -2960,6 +2960,66 @@
 ]
 },
 {
+"ep": 137,
+"ko": {
+"id": "77jwkgbKuoU",
+"title": "목마른 영혼을 찾아오시는 예수님"
+},
+"en": {
+"id": "a7XoD9_mlcw",
+"title": "Jesus Meets the Thirsty Soul"
+},
+"refs": [
+[
+"john",
+4
+]
+],
+"verses": [
+"요한복음 4:1–26"
+]
+},
+{
+"ep": 138,
+"ko": {
+"id": "lVMDpxDzaK8",
+"title": "양을 위해 목숨을 내어 주는 선한 목자"
+},
+"en": {
+"id": "bco0WD9jN0g",
+"title": "The Good Shepherd Lays Down His Life"
+},
+"refs": [
+[
+"john",
+10
+]
+],
+"verses": [
+"요한복음 10:11–18"
+]
+},
+{
+"ep": 139,
+"ko": {
+"id": "DmHmbtk57Oo",
+"title": "의심을 품은 도마에게 찾아오신 주님"
+},
+"en": {
+"id": "fhGzoRxSsw8",
+"title": "Jesus Meets Thomas in His Doubt"
+},
+"refs": [
+[
+"john",
+20
+]
+],
+"verses": [
+"요한복음 20:24–29"
+]
+},
+{
 "ep": 140,
 "ko": {
 "id": "FosUpKCp9c8",
@@ -3201,7 +3261,10 @@
 },
 {
 "ep": 152,
-"ko": null,
+"ko": {
+"id": "I2dhTOd-lxk",
+"title": "서로 다른 지체가 함께 이루는 한 몸"
+},
 "en": {
 "id": "Uzw0Z7MgRHw",
 "title": "Different Members, One Body Together"
@@ -3458,7 +3521,10 @@
 },
 {
 "ep": 165,
-"ko": null,
+"ko": {
+"id": "vDfZCwlyLlo",
+"title": "보이지 않는 싸움에서 하나님의 전신갑주 입기"
+},
 "en": {
 "id": "BtVw6UzfctA",
 "title": "Put on God's Armor in an Unseen Struggle"
@@ -3659,7 +3725,10 @@
 "id": "B0ExDXrSAQc",
 "title": "말과 삶으로 본이 되는 믿음"
 },
-"en": null,
+"en": {
+"id": "E_-qBpWFSSI",
+"title": "Be an Example in Speech and Life"
+},
 "refs": [
 [
 "1timothy",
@@ -3832,7 +3901,10 @@
 },
 {
 "ep": 184,
-"ko": null,
+"ko": {
+"id": "peiceGbY0nE",
+"title": "예수를 바라보며 인내의 경주를 달리기"
+},
 "en": {
 "id": "KoeaKZrEvIc",
 "title": "Run with Endurance, Fixing Our Eyes on Jesus"
@@ -4145,6 +4217,86 @@
 ],
 "verses": [
 "요한계시록 1:9–20"
+]
+},
+{
+"ep": 200,
+"ko": {
+"id": "sjn9ZYd4IpU",
+"title": "처음 사랑으로 돌아오라"
+},
+"en": {
+"id": "F61jGt7zzjQ",
+"title": "Return to Your First Love"
+},
+"refs": [
+[
+"revelation",
+2
+]
+],
+"verses": [
+"요한계시록 2:1–7"
+]
+},
+{
+"ep": 201,
+"ko": {
+"id": "AjXOX7YceXU",
+"title": "문밖에서 두드리시는 주님"
+},
+"en": {
+"id": "o9r1wMJZGWg",
+"title": "The Lord Knocks at the Door"
+},
+"refs": [
+[
+"revelation",
+3
+]
+],
+"verses": [
+"요한계시록 3:14–22"
+]
+},
+{
+"ep": 202,
+"ko": {
+"id": "1d6hZxdnVrE",
+"title": "합당한 찬양을 받으실 어린양"
+},
+"en": {
+"id": "tI9YzG3aH0I",
+"title": "Worthy Is the Lamb"
+},
+"refs": [
+[
+"revelation",
+5
+]
+],
+"verses": [
+"요한계시록 5:1–14"
+]
+},
+{
+"ep": 203,
+"ko": {
+"id": "3BFkfo4pfL4",
+"title": "모든 것을 새롭게 하시는 하나님"
+},
+"en": {
+"id": "aziDZS4TiXU",
+"title": "God Makes All Things New"
+},
+"refs": [
+[
+"revelation",
+21
+]
+],
+"verses": [
+"요한계시록 21:1–7"
 ]
 },
 {
