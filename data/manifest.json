@@ -1,5 +1,5 @@
 {
-"version": 1798792659,
+"version": 1798792749,
 "files": {
 "bible/1chronicles.json": "78e6daa4bf0dc25c",
 "bible/1corinthians.json": "a80f3efc44e66a4d",
@@ -86,7 +86,7 @@
 "en/2thessalonians.json": "67498427b2c6382a",
 "en/2timothy.json": "73f3452e853e8518",
 "en/3john.json": "29886c746d5d1d3b",
-"en/acts.json": "ba1ba37c7fb774ba",
+"en/acts.json": "74af0296142f7b14",
 "en/amos.json": "8e71ea5456a334c8",
 "en/colossians.json": "345cb2a36d83b638",
 "en/daniel.json": "6eead3679bba72cd",
@@ -128,7 +128,7 @@
 "en/philippians.json": "b398b82f7009a761",
 "en/proverbs.json": "b0d106411f225b85",
 "en/psalms.json": "b57296bbc1b65243",
-"en/revelation.json": "ccda4d9a7822bd5c",
+"en/revelation.json": "5d166e1b7999aeda",
 "en/romans.json": "5faea0cd50fbb4c6",
 "en/ruth.json": "7cc8c94d1d5ad367",
 "en/songofsolomon.json": "3b53eaab747ecb1b",
@@ -136,7 +136,7 @@
 "en/zechariah.json": "12c11dd1916f7979",
 "en/zephaniah.json": "5b5de5481c4226fb",
 "en_blocked.json": "bf21a9e8fbc5a384",
-"meditations.json": "b3950745e8ea3125",
+"meditations.json": "13d98cd4bd611af2",
 "speech.json": "b1555db7acc27a60",
 "story/nt01.json": "ab0f578b16535579",
 "story/nt02.json": "7512045007c0907c",
