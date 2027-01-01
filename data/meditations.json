@@ -2863,7 +2863,10 @@
 },
 {
 "ep": 133,
-"ko": null,
+"ko": {
+"id": "-yeo3ZuS-tY",
+"title": "삭개오를 찾아오신 예수님과 삶의 변화"
+},
 "en": {
 "id": "ckgVMRkb_C8",
 "title": "Jesus Sees Zacchaeus"
@@ -2880,7 +2883,10 @@
 },
 {
 "ep": 134,
-"ko": null,
+"ko": {
+"id": "Z3ECAuWoGFQ",
+"title": "낙심한 길 위에서 다시 열리는 말씀"
+},
 "en": {
 "id": "jnzdmUKVRXI",
 "title": "Hope on the Road to Emmaus"
@@ -2897,7 +2903,10 @@
 },
 {
 "ep": 135,
-"ko": null,
+"ko": {
+"id": "uLpZiGIzCxE",
+"title": "우리 가운데 오신 말씀"
+},
 "en": {
 "id": "YoTF3If0v6s",
 "title": "The Word Dwelt Among Us"
@@ -2910,6 +2919,1194 @@
 ],
 "verses": [
 "요한복음 1:1–14"
+]
+},
+{
+"ep": 136,
+"ko": {
+"id": "tGlaCrivsUQ",
+"title": "새 생명과 세상을 향한 하나님의 사랑"
+},
+"en": {
+"id": "CExK9hTSBqI",
+"title": "New Life and God's Love for the World"
+},
+"refs": [
+[
+"john",
+3
+]
+],
+"verses": [
+"요한복음 3:1–17"
+]
+},
+{
+"ep": 140,
+"ko": {
+"id": "FosUpKCp9c8",
+"title": "성령이 열어 주신 서로의 언어"
+},
+"en": {
+"id": "_Kl83P641kE",
+"title": "The Spirit Opens a Language We Can Share"
+},
+"refs": [
+[
+"acts",
+2
+]
+],
+"verses": [
+"사도행전 2:1–13"
+]
+},
+{
+"ep": 141,
+"ko": {
+"id": "iCFpLRHeXxE",
+"title": "함께 배우고 나누며 자라는 공동체"
+},
+"en": {
+"id": "zaxEOjWSbWc",
+"title": "A Community That Grows by Learning and Sharing"
+},
+"refs": [
+[
+"acts",
+2
+]
+],
+"verses": [
+"사도행전 2:42–47"
+]
+},
+{
+"ep": 142,
+"ko": {
+"id": "3jRhaHTSoWg",
+"title": "한 사람에게로 이끄시는 하나님의 길"
+},
+"en": {
+"id": "uFnfMArqun4",
+"title": "God's Road That Leads to One Person"
+},
+"refs": [
+[
+"acts",
+8
+]
+],
+"verses": [
+"사도행전 8:26–40"
+]
+},
+{
+"ep": 143,
+"ko": {
+"id": "_eWFIBURlQY",
+"title": "박해자를 증인으로 바꾸시는 은혜"
+},
+"en": {
+"id": "44Aw9XmtigE",
+"title": "Grace Turns a Persecutor into a Witness"
+},
+"refs": [
+[
+"acts",
+9
+]
+],
+"verses": [
+"사도행전 9:1–19"
+]
+},
+{
+"ep": 144,
+"ko": {
+"id": "PYS_SkQXyec",
+"title": "한밤중의 찬송과 간수의 새 출발"
+},
+"en": {
+"id": "26qnJWJ3yAU",
+"title": "Midnight Praise and a Jailer's New Beginning"
+},
+"refs": [
+[
+"acts",
+16
+]
+],
+"verses": [
+"사도행전 16:25–34"
+]
+},
+{
+"ep": 145,
+"ko": {
+"id": "dhrmlfJScdA",
+"title": "행위가 아니라 은혜로 주시는 의"
+},
+"en": {
+"id": "mAOxJsNKLhc",
+"title": "Righteousness Given by Grace, Not Earned"
+},
+"refs": [
+[
+"romans",
+3
+]
+],
+"verses": [
+"로마서 3:21–26"
+]
+},
+{
+"ep": 146,
+"ko": {
+"id": "SwF4T4SaKMo",
+"title": "환난 중에도 자라나는 소망"
+},
+"en": {
+"id": "vrVwvTOQnNs",
+"title": "Hope That Grows Even in Suffering"
+},
+"refs": [
+[
+"romans",
+5
+]
+],
+"verses": [
+"로마서 5:1–11"
+]
+},
+{
+"ep": 147,
+"ko": {
+"id": "MoojY1G0okM",
+"title": "어떤 것도 끊을 수 없는 하나님의 사랑"
+},
+"en": {
+"id": "mnpS_ZyP9bQ",
+"title": "Nothing Can Separate Us from God's Love"
+},
+"refs": [
+[
+"romans",
+8
+]
+],
+"verses": [
+"로마서 8:18–39"
+]
+},
+{
+"ep": 148,
+"ko": {
+"id": "F8Qv_o3wPPQ",
+"title": "삶을 드리는 예배와 서로 다른 은사"
+},
+"en": {
+"id": "5m41MYjg5tk",
+"title": "Worship with Our Lives and Different Gifts"
+},
+"refs": [
+[
+"romans",
+12
+]
+],
+"verses": [
+"로마서 12:1–8"
+]
+},
+{
+"ep": 149,
+"ko": {
+"id": "BkYUpnm75qQ",
+"title": "악을 악으로 갚지 않는 사랑"
+},
+"en": {
+"id": "IRrEYmUfMmk",
+"title": "Love That Does Not Repay Evil for Evil"
+},
+"refs": [
+[
+"romans",
+12
+]
+],
+"verses": [
+"로마서 12:9–21"
+]
+},
+{
+"ep": 150,
+"ko": {
+"id": "BxGQwKTgWY0",
+"title": "편 가르기를 넘어 그리스도 안에서 하나 되기"
+},
+"en": {
+"id": "2QnQdUQKTTM",
+"title": "United in Christ Beyond Factions"
+},
+"refs": [
+[
+"1corinthians",
+1
+]
+],
+"verses": [
+"고린도전서 1:10–17"
+]
+},
+{
+"ep": 151,
+"ko": {
+"id": "wEF_HGwzc2o",
+"title": "몸으로 하나님께 영광 돌리기"
+},
+"en": {
+"id": "EhZhCUjLNpU",
+"title": "Honor God with Your Body"
+},
+"refs": [
+[
+"1corinthians",
+6
+]
+],
+"verses": [
+"고린도전서 6:12–20"
+]
+},
+{
+"ep": 152,
+"ko": null,
+"en": {
+"id": "Uzw0Z7MgRHw",
+"title": "Different Members, One Body Together"
+},
+"refs": [
+[
+"1corinthians",
+12
+]
+],
+"verses": [
+"고린도전서 12:12–27"
+]
+},
+{
+"ep": 153,
+"ko": {
+"id": "qf7bLCEPuZE",
+"title": "사랑 없이는 아무것도 아니다"
+},
+"en": {
+"id": "onYZnlXCDDo",
+"title": "Without Love, Nothing Is Gained"
+},
+"refs": [
+[
+"1corinthians",
+13
+]
+],
+"verses": [
+"고린도전서 13:1–13"
+]
+},
+{
+"ep": 154,
+"ko": {
+"id": "WEEO5zx3c1I",
+"title": "부활 소망이 바꾸는 오늘의 삶"
+},
+"en": {
+"id": "j6vPNs_gA5o",
+"title": "How Resurrection Hope Changes Today"
+},
+"refs": [
+[
+"1corinthians",
+15
+]
+],
+"verses": [
+"고린도전서 15:12–28"
+]
+},
+{
+"ep": 155,
+"ko": {
+"id": "nekDhhrJhwc",
+"title": "환난 중 위로받아 다른 이를 위로하기"
+},
+"en": {
+"id": "f5ZtA62KtlA",
+"title": "Comforted in Trouble, Comforting Others"
+},
+"refs": [
+[
+"2corinthians",
+1
+]
+],
+"verses": [
+"고린도후서 1:3–7"
+]
+},
+{
+"ep": 156,
+"ko": {
+"id": "bAvG07QdV1M",
+"title": "질그릇에 담긴 보배와 낙심하지 않는 믿음"
+},
+"en": {
+"id": "xoNIXua23Ys",
+"title": "Treasure in Jars of Clay, Faith That Does Not Lose Heart"
+},
+"refs": [
+[
+"2corinthians",
+4
+]
+],
+"verses": [
+"고린도후서 4:7–18"
+]
+},
+{
+"ep": 157,
+"ko": {
+"id": "gpQhZt_Txd0",
+"title": "화목하게 하시는 하나님과 화해의 사명"
+},
+"en": {
+"id": "ddraQk3ROUU",
+"title": "God Reconciles Us and Gives Us a Ministry of Reconciliation"
+},
+"refs": [
+[
+"2corinthians",
+5
+]
+],
+"verses": [
+"고린도후서 5:14–21"
+]
+},
+{
+"ep": 158,
+"ko": {
+"id": "eJELIPRuJZg",
+"title": "넉넉함으로 나누는 기쁨"
+},
+"en": {
+"id": "dpo5R1YJxhU",
+"title": "The Joy of Sharing from What We Have"
+},
+"refs": [
+[
+"2corinthians",
+8
+]
+],
+"verses": [
+"고린도후서 8:1–15"
+]
+},
+{
+"ep": 159,
+"ko": {
+"id": "2kOx-sK0QV8",
+"title": "약함 가운데 온전해지는 은혜"
+},
+"en": {
+"id": "85m4SzOgO-A",
+"title": "Grace Made Complete in Weakness"
+},
+"refs": [
+[
+"2corinthians",
+12
+]
+],
+"verses": [
+"고린도후서 12:7–10"
+]
+},
+{
+"ep": 160,
+"ko": {
+"id": "jdszm6cSkEU",
+"title": "내 안에 사시는 그리스도"
+},
+"en": {
+"id": "NTQ9aRvF9o0",
+"title": "Christ Lives in Me"
+},
+"refs": [
+[
+"galatians",
+2
+]
+],
+"verses": [
+"갈라디아서 2:15–21"
+]
+},
+{
+"ep": 161,
+"ko": {
+"id": "hnQ3098T24M",
+"title": "자유를 사랑으로 섬기는 삶"
+},
+"en": {
+"id": "KiYkfRaLUac",
+"title": "Freedom That Serves Through Love"
+},
+"refs": [
+[
+"galatians",
+5
+]
+],
+"verses": [
+"갈라디아서 5:1–15"
+]
+},
+{
+"ep": 162,
+"ko": {
+"id": "7X8EUCfqfW8",
+"title": "성령의 열매로 드러나는 새로운 삶"
+},
+"en": {
+"id": "Ot4OMgkxVAA",
+"title": "A New Life Revealed in the Fruit of the Spirit"
+},
+"refs": [
+[
+"galatians",
+5
+]
+],
+"verses": [
+"갈라디아서 5:16–26"
+]
+},
+{
+"ep": 163,
+"ko": {
+"id": "hXDn-HG9n4I",
+"title": "은혜로 살리시고 선한 일을 맡기신 하나님"
+},
+"en": {
+"id": "ovJ6A0ZBRjI",
+"title": "Saved by Grace and Given Good Work to Do"
+},
+"refs": [
+[
+"ephesians",
+2
+]
+],
+"verses": [
+"에베소서 2:1–10"
+]
+},
+{
+"ep": 164,
+"ko": {
+"id": "vBvVkwYuB_I",
+"title": "다양성 속에서 자라나는 그리스도의 한 몸"
+},
+"en": {
+"id": "JRLlBhs8e24",
+"title": "Christ's One Body Growing Through Diversity"
+},
+"refs": [
+[
+"ephesians",
+4
+]
+],
+"verses": [
+"에베소서 4:1–16"
+]
+},
+{
+"ep": 165,
+"ko": null,
+"en": {
+"id": "BtVw6UzfctA",
+"title": "Put on God's Armor in an Unseen Struggle"
+},
+"refs": [
+[
+"ephesians",
+6
+]
+],
+"verses": [
+"에베소서 6:10–18"
+]
+},
+{
+"ep": 166,
+"ko": {
+"id": "snxoUDQ6MnM",
+"title": "자신을 낮추신 그리스도의 마음"
+},
+"en": {
+"id": "gt2lDqA0UYE",
+"title": "The Mind of Christ Who Humbled Himself"
+},
+"refs": [
+[
+"philippians",
+2
+]
+],
+"verses": [
+"빌립보서 2:1–11"
+]
+},
+{
+"ep": 167,
+"ko": {
+"id": "0wFz0EQDCgE",
+"title": "염려를 기도로 맡기고 평강을 지키기"
+},
+"en": {
+"id": "weTi6A5h-84",
+"title": "Entrust Anxiety to Prayer and Guard Your Peace"
+},
+"refs": [
+[
+"philippians",
+4
+]
+],
+"verses": [
+"빌립보서 4:4–9"
+]
+},
+{
+"ep": 168,
+"ko": {
+"id": "CC290WKOKBo",
+"title": "만물의 중심이신 그리스도"
+},
+"en": {
+"id": "zkQeF8sEXXM",
+"title": "Christ at the Center of All Things"
+},
+"refs": [
+[
+"colossians",
+1
+]
+],
+"verses": [
+"골로새서 1:15–20"
+]
+},
+{
+"ep": 169,
+"ko": {
+"id": "1J9lEHUIo6s",
+"title": "새 사람을 입고 사랑으로 묶이기"
+},
+"en": {
+"id": "rasn6k_xMeE",
+"title": "Put on the New Self, Bound Together in Love"
+},
+"refs": [
+[
+"colossians",
+3
+]
+],
+"verses": [
+"골로새서 3:1–17"
+]
+},
+{
+"ep": 170,
+"ko": {
+"id": "YVKBZxH1ie0",
+"title": "사람의 칭찬보다 하나님께 충실한 섬김"
+},
+"en": {
+"id": "InMxvOAP2Q8",
+"title": "Serving Faithfully Before God, Not for Human Praise"
+},
+"refs": [
+[
+"1thessalonians",
+2
+]
+],
+"verses": [
+"데살로니가전서 2:1–12"
+]
+},
+{
+"ep": 171,
+"ko": {
+"id": "D2h0y_OEAVo",
+"title": "슬픔 가운데 붙드는 부활의 소망"
+},
+"en": {
+"id": "tzisuBQqX2I",
+"title": "Resurrection Hope Held in Grief"
+},
+"refs": [
+[
+"1thessalonians",
+4
+]
+],
+"verses": [
+"데살로니가전서 4:13–18"
+]
+},
+{
+"ep": 172,
+"ko": {
+"id": "StOhdKSuODI",
+"title": "서로 세우며 끝까지 선을 따르기"
+},
+"en": {
+"id": "jq25ZLDx6JY",
+"title": "Build One Another Up and Keep Following Good"
+},
+"refs": [
+[
+"1thessalonians",
+5
+]
+],
+"verses": [
+"데살로니가전서 5:12–24"
+]
+},
+{
+"ep": 173,
+"ko": {
+"id": "HeBVnq_UMFY",
+"title": "낙심하지 말고 선을 행하기"
+},
+"en": {
+"id": "qEaGMdu6yiA",
+"title": "Do Not Grow Weary of Doing Good"
+},
+"refs": [
+[
+"2thessalonians",
+3
+]
+],
+"verses": [
+"데살로니가후서 3:6–13"
+]
+},
+{
+"ep": 174,
+"ko": {
+"id": "vv9HBzEGd7Q",
+"title": "죄인을 오래 참아 사명자로 세우시는 은혜"
+},
+"en": {
+"id": "EZpwXfIYqLo",
+"title": "Grace That Patiently Makes a Sinner a Servant"
+},
+"refs": [
+[
+"1timothy",
+1
+]
+],
+"verses": [
+"디모데전서 1:12–17"
+]
+},
+{
+"ep": 175,
+"ko": {
+"id": "B0ExDXrSAQc",
+"title": "말과 삶으로 본이 되는 믿음"
+},
+"en": null,
+"refs": [
+[
+"1timothy",
+4
+]
+],
+"verses": [
+"디모데전서 4:6–16"
+]
+},
+{
+"ep": 176,
+"ko": {
+"id": "EohwM03s_UQ",
+"title": "자족과 나눔으로 참된 부를 쌓기"
+},
+"en": {
+"id": "LyAhy4ZK7QM",
+"title": "Build True Wealth Through Contentment and Generosity"
+},
+"refs": [
+[
+"1timothy",
+6
+]
+],
+"verses": [
+"디모데전서 6:6–19"
+]
+},
+{
+"ep": 177,
+"ko": {
+"id": "WXClqjIFpAM",
+"title": "두려움 대신 받은 은사를 다시 불붙이기"
+},
+"en": {
+"id": "kF656jX5J5o",
+"title": "Fan into Flame Your Gift Instead of Fear"
+},
+"refs": [
+[
+"2timothy",
+1
+]
+],
+"verses": [
+"디모데후서 1:6–14"
+]
+},
+{
+"ep": 178,
+"ko": {
+"id": "6pYjyO9AbtI",
+"title": "말씀으로 준비되는 하나님의 사람"
+},
+"en": {
+"id": "d5i_A22niNc",
+"title": "A Person of God Equipped by Scripture"
+},
+"refs": [
+[
+"2timothy",
+3
+]
+],
+"verses": [
+"디모데후서 3:14–17"
+]
+},
+{
+"ep": 179,
+"ko": {
+"id": "24dHizCKx_Y",
+"title": "은혜가 가르치는 절제와 선한 삶"
+},
+"en": {
+"id": "72LN9pcoacw",
+"title": "Grace Trains Us for Self-Control and Good Living"
+},
+"refs": [
+[
+"titus",
+2
+]
+],
+"verses": [
+"디도서 2:11–14"
+]
+},
+{
+"ep": 181,
+"ko": {
+"id": "8-4FSNmk4J4",
+"title": "은혜의 보좌 앞으로 담대히 나아가기"
+},
+"en": {
+"id": "7NQvv8Fdfc8",
+"title": "Approach the Throne of Grace with Confidence"
+},
+"refs": [
+[
+"hebrews",
+4
+]
+],
+"verses": [
+"히브리서 4:14–16"
+]
+},
+{
+"ep": 182,
+"ko": {
+"id": "VL0R8FngTPA",
+"title": "서로 격려하며 모이기를 힘쓰기"
+},
+"en": {
+"id": "SZbc2aYoFOA",
+"title": "Meet Together and Encourage One Another"
+},
+"refs": [
+[
+"hebrews",
+10
+]
+],
+"verses": [
+"히브리서 10:19–25"
+]
+},
+{
+"ep": 183,
+"ko": {
+"id": "JE2tZIktw_g",
+"title": "보이지 않아도 약속을 바라보는 믿음"
+},
+"en": {
+"id": "ZQppcrGaYkA",
+"title": "Faith That Looks to the Promise We Cannot Yet See"
+},
+"refs": [
+[
+"hebrews",
+11
+]
+],
+"verses": [
+"히브리서 11:1–16"
+]
+},
+{
+"ep": 184,
+"ko": null,
+"en": {
+"id": "KoeaKZrEvIc",
+"title": "Run with Endurance, Fixing Our Eyes on Jesus"
+},
+"refs": [
+[
+"hebrews",
+12
+]
+],
+"verses": [
+"히브리서 12:1–3"
+]
+},
+{
+"ep": 185,
+"ko": {
+"id": "9HlzFLyvB70",
+"title": "낯선 이를 대접하고 돈보다 하나님을 의지하기"
+},
+"en": {
+"id": "wy5qIX8iL54",
+"title": "Welcome Strangers and Trust God More Than Money"
+},
+"refs": [
+[
+"hebrews",
+13
+]
+],
+"verses": [
+"히브리서 13:1–6"
+]
+},
+{
+"ep": 186,
+"ko": {
+"id": "gZAE_4hRSSE",
+"title": "시련 속에서 지혜를 구하는 믿음"
+},
+"en": {
+"id": "O566ik9vVVE",
+"title": "A Faith That Asks for Wisdom in Trials"
+},
+"refs": [
+[
+"james",
+1
+]
+],
+"verses": [
+"야고보서 1:2–8"
+]
+},
+{
+"ep": 187,
+"ko": {
+"id": "zZqf36OnTxA",
+"title": "듣기만 하지 않고 말씀을 행하기"
+},
+"en": {
+"id": "xERW5L-VxlU",
+"title": "Do the Word, Not Only Hear It"
+},
+"refs": [
+[
+"james",
+1
+]
+],
+"verses": [
+"야고보서 1:19–27"
+]
+},
+{
+"ep": 188,
+"ko": {
+"id": "K3jXQLJ0y54",
+"title": "행함으로 살아 움직이는 믿음"
+},
+"en": {
+"id": "EIWjQLlWa4A",
+"title": "A Faith Made Alive Through Action"
+},
+"refs": [
+[
+"james",
+2
+]
+],
+"verses": [
+"야고보서 2:14–26"
+]
+},
+{
+"ep": 189,
+"ko": {
+"id": "Smwk-NusqpM",
+"title": "고난 가운데 지켜지는 산 소망"
+},
+"en": {
+"id": "GD5iNnFXfTg",
+"title": "A Living Hope Kept Through Suffering"
+},
+"refs": [
+[
+"1peter",
+1
+]
+],
+"verses": [
+"베드로전서 1:3–9"
+]
+},
+{
+"ep": 190,
+"ko": {
+"id": "BcYKT555ky4",
+"title": "어둠에서 불러내신 뜻을 드러내는 삶"
+},
+"en": {
+"id": "e8o3TITV3Nc",
+"title": "Live to Declare the One Who Called You from Darkness"
+},
+"refs": [
+[
+"1peter",
+2
+]
+],
+"verses": [
+"베드로전서 2:9–12"
+]
+},
+{
+"ep": 191,
+"ko": {
+"id": "leqBPWaWwPs",
+"title": "염려를 맡기고 믿음에 굳게 서기"
+},
+"en": {
+"id": "QffEVw7mLFg",
+"title": "Cast Your Anxiety and Stand Firm in Faith"
+},
+"refs": [
+[
+"1peter",
+5
+]
+],
+"verses": [
+"베드로전서 5:6–11"
+]
+},
+{
+"ep": 192,
+"ko": {
+"id": "DFuHzc-xtls",
+"title": "믿음에 덕과 사랑을 더하며 자라가기"
+},
+"en": {
+"id": "futQjXlTW6A",
+"title": "Grow by Adding Love and Goodness to Faith"
+},
+"refs": [
+[
+"2peter",
+1
+]
+],
+"verses": [
+"베드로후서 1:3–11"
+]
+},
+{
+"ep": 193,
+"ko": {
+"id": "seq6IDuPPoI",
+"title": "죄를 숨기지 않고 빛 가운데 걷기"
+},
+"en": {
+"id": "jWvgFZPM7nw",
+"title": "Walk in the Light Without Hiding Sin"
+},
+"refs": [
+[
+"1john",
+1
+]
+],
+"verses": [
+"요한일서 1:5–2"
+]
+},
+{
+"ep": 194,
+"ko": {
+"id": "3WCcnHKQ31A",
+"title": "말이 아니라 행동과 진실로 사랑하기"
+},
+"en": {
+"id": "owzXv4cmP68",
+"title": "Love in Action and Truth, Not Words Alone"
+},
+"refs": [
+[
+"1john",
+3
+]
+],
+"verses": [
+"요한일서 3:16–24"
+]
+},
+{
+"ep": 195,
+"ko": {
+"id": "ZWPD6FmykT0",
+"title": "먼저 사랑하신 하나님을 닮아 사랑하기"
+},
+"en": {
+"id": "ORlR6v2OJu8",
+"title": "Love Like the God Who Loved Us First"
+},
+"refs": [
+[
+"1john",
+4
+]
+],
+"verses": [
+"요한일서 4:7–21"
+]
+},
+{
+"ep": 196,
+"ko": {
+"id": "U3nwliobEao",
+"title": "진리 안에서 걷고 사랑을 지키기"
+},
+"en": {
+"id": "wWNkYnmzbd8",
+"title": "Walk in Truth and Keep Love"
+},
+"refs": [
+[
+"2john",
+1
+]
+],
+"verses": [
+"요한이서 1:4–11"
+]
+},
+{
+"ep": 197,
+"ko": {
+"id": "Z53jNmP_W9A",
+"title": "복음을 전하는 이들을 기쁨으로 돕기"
+},
+"en": {
+"id": "EWaG1t-xtss",
+"title": "Joyfully Support Those Who Serve the Gospel"
+},
+"refs": [
+[
+"3john",
+1
+]
+],
+"verses": [
+"요한삼서 1:2–8"
+]
+},
+{
+"ep": 198,
+"ko": {
+"id": "Rio9s0R35dM",
+"title": "믿음 위에 서서 서로를 세우고 하나님께 맡기기"
+},
+"en": {
+"id": "icKUDGPfONw",
+"title": "Build One Another Up in Faith and Entrust All to God"
+},
+"refs": [
+[
+"jude",
+1
+]
+],
+"verses": [
+"유다서 1:20–25"
+]
+},
+{
+"ep": 199,
+"ko": {
+"id": "RpsA76OAg2U",
+"title": "고난 중인 교회 가운데 서 계신 그리스도"
+},
+"en": {
+"id": "TGlCKs8AX38",
+"title": "Christ Stands Among the Church in Suffering"
+},
+"refs": [
+[
+"revelation",
+1
+]
+],
+"verses": [
+"요한계시록 1:9–20"
 ]
 },
 {
